@@ -36,15 +36,54 @@ A degree-2048 setup trial recorded 113 solver refusals. A parity check ruled out
 
 ## Research findings
 
-| Finding and question | Result | Evidence and limits |
-|---|---|---|
-| **Shifted-norm coprimality criterion**<br>Can shifted norms detect coprimality? | [The combined gcd test](docs/math-note.md) uses $N$ consecutive shifts and $n(g)$. | Multiple derivations. Sharpness is a worst-case statement. |
-| **Exact ideal-norm identity**<br>What does the full gcd measure? | [The proposed identity](docs/ideal-index.md) gives the ideal index, including prime powers. | A proof and [459,186 finite checks](experiments/ideals/ideal_norm.txt), including two zero-input conventions. |
-| **Modular correction algorithm**<br>Can a scaled solution be corrected? | [A modular certificate](docs/correction.md) combines residues without factoring the scalar gcd. | [103 selected cases](experiments/correction/stats.txt) reproduced, plus two constructed examples. |
-| **Automatic preservation of the reduction interval**<br>Does correction require reducing again? | Centering the correction preserves the half-open projection interval under the stated hypotheses. | [Coefficientwise proof](docs/correction.md) for odd gcd and an already reduced scaled pair. |
-| **Short-shift probability bounds**<br>How often can a short list miss? | [A proposed upper bound](docs/short-shifts.md) for five individual shifts is $2.862\times10^{-5}$. | Two numerical checks. The ideal distribution is conditioned on solvable pairs of units **before** the norm filter. |
-| **Tighter prime-tail bound**<br>Can the prime tail be bounded without ERH? | [Elementary sieving](experiments/bounds/shifts_bound.txt) bounds the split contribution by $4.040\times10^{-7}$. | A refinement of the earlier ideal-law calculation. |
-| **FLINT optimization**<br>Can an exact solve run faster? | [FLINT tests](experiments/benchmarks/paired.txt) measured 6.64× and 7.91× on two inputs. | An existing technique applied to a particular Python implementation. Timings cover the solve only. |
+### 1. Shifted-norm coprimality criterion
+
+*Can shifted norms detect coprimality?*
+
+- **Result:** [The combined gcd test](docs/math-note.md) uses $N$ consecutive shifts and $n(g)$.
+- **Evidence and limits:** Multiple derivations. Sharpness is a worst-case statement.
+
+### 2. Exact ideal-norm identity
+
+*What does the full gcd measure?*
+
+- **Result:** [The proposed identity](docs/ideal-index.md) gives the ideal index, including prime powers.
+- **Evidence and limits:** A proof and [459,186 finite checks](experiments/ideals/ideal_norm.txt), including two zero-input conventions.
+
+### 3. Modular correction algorithm
+
+*Can a scaled solution be corrected?*
+
+- **Result:** [A modular certificate](docs/correction.md) combines residues without factoring the scalar gcd.
+- **Evidence and limits:** [103 selected cases](experiments/correction/stats.txt) reproduced, plus two constructed examples.
+
+### 4. Automatic preservation of the reduction interval
+
+*Does correction require reducing again?*
+
+- **Result:** Centering the correction preserves the half-open projection interval under the stated hypotheses.
+- **Evidence and limits:** [Coefficientwise proof](docs/correction.md) for odd gcd and an already reduced scaled pair.
+
+### 5. Short-shift probability bounds
+
+*How often can a short list miss?*
+
+- **Result:** [A proposed upper bound](docs/short-shifts.md) for five individual shifts is $2.862\times10^{-5}$.
+- **Evidence and limits:** Two numerical checks. The ideal distribution is conditioned on solvable pairs of units **before** the norm filter.
+
+### 6. Tighter prime-tail bound
+
+*Can the prime tail be bounded without ERH?*
+
+- **Result:** [Elementary sieving](experiments/bounds/shifts_bound.txt) bounds the split contribution by $4.040\times10^{-7}$.
+- **Evidence and limits:** A refinement of the earlier ideal-law calculation.
+
+### 7. FLINT optimization
+
+*Can an exact solve run faster?*
+
+- **Result:** [FLINT tests](experiments/benchmarks/paired.txt) measured 6.64× and 7.91× on two inputs.
+- **Evidence and limits:** An existing technique applied to a particular Python implementation. Timings cover the solve only.
 
 These seven entries are related results. They do not constitute seven independent novelty claims.
 
