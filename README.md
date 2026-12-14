@@ -6,7 +6,7 @@ When a recursive solver rejects two polynomials, can their equation still have a
 
 The motivating equation is $fG-gF=q$ in $R=\mathbb Z[X]/(X^N+1)$ for $N\ge2$ a power of two. Here $n(h)$ denotes the absolute field norm. The original [offline first-message KEM project](https://github.com/ngzhengyu9797/pqc-research-archive) uses a scalar coprimality test during setup. This research repository studies the arithmetic in isolation.
 
-[Worked example](#an-example-by-hand) · [Index proof](docs/ideal-index.md) · [Correction](docs/correction.md) · [Probability bounds](docs/short-shifts.md) · [Reproduction](REPRODUCING.md) · [Prior work](docs/sources.md)
+[How the seven findings developed](docs/research-history.md) · [Worked example](#an-example-by-hand) · [Index proof](docs/ideal-index.md) · [Correction](docs/correction.md) · [Probability bounds](docs/short-shifts.md) · [Reproduction](REPRODUCING.md) · [Prior work](docs/sources.md)
 
 ## An example by hand
 
@@ -27,6 +27,12 @@ python3 demo.py
 ```
 
 [The example](demo.py) also checks the projection interval using integer arithmetic. The [degree-2048 tests](tests/test_correction.py) include two constructed pairs where separate attempts at shifts $0,1,-1$ fail but the combined correction works.
+
+## Where the question came from
+
+A degree-2048 setup trial recorded 113 solver refusals. A parity check ruled out a solution in 101 cases. In the remaining 12, changing one polynomial and then transforming the answer back gave exact solutions. Later experiments showed that two unsuccessful tests could together certify a solvable pair.
+
+[Read the research history](docs/research-history.md) to follow the examples, the shift from coprimality to the full ideal index, and the experiments behind the probability bounds and timings.
 
 ## Research findings
 

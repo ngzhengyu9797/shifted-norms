@@ -2,6 +2,8 @@
 
 ## Research context
 
+The [research history](research-history.md) connects each result to the observations and experiments that prompted it.
+
 This collection grew out of the [post-quantum research archive](https://github.com/ngzhengyu9797/pqc-research-archive). The motivating goal is forward secrecy for offline first messages under a reusable public key. The arithmetic question arose during setup experiments. No result here establishes forward secrecy, receiver availability, secure erasure, or a concrete security level relative to ML-KEM.
 
 The research used AI assistance from OpenAI models and Devin for exploration, derivations, code and review. Several checks share sources or methods. Separate computations by one assistant are reproducibility checks. They do not constitute independent human review. The contributor roles and priority of each mathematical result still require confirmation before a publication makes authorship or novelty claims.
