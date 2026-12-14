@@ -1,0 +1,6 @@
+16760833 2026121603 57 flint CPU 3.096 s, 11 residual checks, exact equation
+16760833 2026121603 57 archive CPU 20.546 s, 11 residual checks, exact equation
+equal f2f3409876815fcc7a722591f1229a96b30b49a0b07caf27010cbaf0f27cf621 ratio 6.64
+8380417 2026121304 101 archive CPU 16.996 s, 11 residual checks, exact equation
+8380417 2026121304 101 flint CPU 2.149 s, 11 residual checks, exact equation
+equal d90a0c44e7a1c1ab24f9fe565bee787a789662f0ff7db518acc48d0ce8ae6569 ratio 7.91

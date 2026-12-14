@@ -1,0 +1,24 @@
+split tail at 1e9 <= 0.0000004039809799 nonsplit d=2,4,8 <= 0.0000001592370991
+total old-note unlisted allowance with wheel <= 0.0000005632180790
+q 16760833
+T and at least one split norm collision through B [ 0.02267776597 , 0.02267776655 ]
+T and common split prime ideal through B [ 0.00001276034 , 0.00001276050 ]
+both q-units and solvable, per raw ideal draw [ 0.74980341422 , 0.74980397760 ]
+both q-units, solvable and scalar gcd >1, per raw ideal draw [ 0.02266444226 , 0.02266556942 ]
+fraction missed among solvable q-unit pairs [ 0.03022715662 , 0.03022868260 ]
+q 8380417
+T and at least one split norm collision through B [ 0.02267219212 , 0.02267219270 ]
+T and common split prime ideal through B [ 0.00001275721 , 0.00001275737 ]
+both q-units and solvable, per raw ideal draw [ 0.74962020009 , 0.74962076347 ]
+both q-units, solvable and scalar gcd >1, per raw ideal draw [ 0.02265887154 , 0.02265999870 ]
+fraction missed among solvable q-unit pairs [ 0.03022711303 , 0.03022863938 ]
+m, any one shift succeeds criterion: all m fail (joint upper, conditional upper), combined-gcd failure conditional upper
+1 0.02612754783753 0.03488324143862 0.03488324143862
+2 0.00396128102415 0.00528875971182 0.00485419709920
+3 0.00067670527181 0.00090347833352 0.00077913112134
+4 0.00011942222252 0.00015944221965 0.00012848610673
+5 0.00002143581875 0.00002861925066 0.00002131298351
+6 0.00000390419692 0.00000521254595 0.00000353932229
+7 0.00000072200242 0.00000096395516 0.00000058772234
+8 0.00000013575252 0.00000018124502 0.00000009755834
+9 0.00000002598744 0.00000003469618 0.00000001618672
