@@ -1,0 +1,121 @@
+{
+ "versions": {
+  "python": "3.10.12",
+  "gmpy2": "2.3.2",
+  "gmp": "GMP 6.3.0",
+  "numpy": "2.2.6",
+  "python-flint": "0.9.0",
+  "qdlib sha256": "2922009f702d6c6e3833bd07110f056f95e209a2ad7fc8fda0908c2b1b2bd9a8",
+  "lift.py sha256": "8fec24848884b6dd69de15f399bdb43334de4295d87caacc19f4e411c602ca18"
+ },
+ "results": {
+  "q=1 n=2 full alphabet [-6,6]": {
+   "classification agrees": 28560,
+   "both refuse, d even": 7224,
+   "converted": 18904,
+   "both refuse, d odd": 2432,
+   "converted with d > 1": 1216,
+   "k_astra = -k_qdlib verified": 1216,
+   "zero pair skipped": 1
+  },
+  "q=1 n=4 full alphabet [-1,1]": {
+   "classification agrees": 6560,
+   "both refuse, d even": 1680,
+   "converted": 4720,
+   "both refuse, d odd": 160,
+   "converted with d > 1": 128,
+   "k_astra = -k_qdlib verified": 128,
+   "zero pair skipped": 1
+  },
+  "q=1 n=8 random [-9,9] seed 20261214 count 20000": {
+   "classification agrees": 20000,
+   "both refuse, d even": 5046,
+   "converted": 14489,
+   "converted with d > 1": 2095,
+   "k_astra = -k_qdlib verified": 2095,
+   "both refuse, d odd": 465,
+   "qdlib certificate with >= 2 moduli": 13,
+   "Astra tries > 2": 153
+  },
+  "q=1 n=16 random [-9,9] seed 20261215 count 2000": {
+   "classification agrees": 2000,
+   "both refuse, d even": 481,
+   "converted": 1514,
+   "converted with d > 1": 57,
+   "k_astra = -k_qdlib verified": 57,
+   "both refuse, d odd": 5
+  },
+  "q=12289 n=2 full alphabet [-6,6]": {
+   "classification agrees": 28560,
+   "both refuse, d even": 7224,
+   "converted": 18904,
+   "both refuse, d odd": 2432,
+   "converted with d > 1": 1216,
+   "k_astra = -k_qdlib verified": 1216,
+   "zero pair skipped": 1
+  },
+  "q=12289 n=4 full alphabet [-1,1]": {
+   "classification agrees": 6560,
+   "both refuse, d even": 1680,
+   "converted": 4720,
+   "both refuse, d odd": 160,
+   "converted with d > 1": 128,
+   "k_astra = -k_qdlib verified": 128,
+   "zero pair skipped": 1
+  },
+  "q=12289 n=8 random [-9,9] seed 20261214 count 20000": {
+   "classification agrees": 20000,
+   "both refuse, d even": 5046,
+   "converted": 14489,
+   "converted with d > 1": 2095,
+   "k_astra = -k_qdlib verified": 2095,
+   "both refuse, d odd": 465,
+   "qdlib certificate with >= 2 moduli": 13,
+   "Astra tries > 2": 153
+  },
+  "q=12289 n=16 random [-9,9] seed 20261215 count 2000": {
+   "classification agrees": 2000,
+   "both refuse, d even": 481,
+   "converted": 1514,
+   "converted with d > 1": 57,
+   "k_astra = -k_qdlib verified": 57,
+   "both refuse, d odd": 5
+  },
+  "q=16760833 n=2 full alphabet [-6,6]": {
+   "classification agrees": 28560,
+   "both refuse, d even": 7224,
+   "converted": 18904,
+   "both refuse, d odd": 2432,
+   "converted with d > 1": 1216,
+   "k_astra = -k_qdlib verified": 1216,
+   "zero pair skipped": 1
+  },
+  "q=16760833 n=4 full alphabet [-1,1]": {
+   "classification agrees": 6560,
+   "both refuse, d even": 1680,
+   "converted": 4720,
+   "both refuse, d odd": 160,
+   "converted with d > 1": 128,
+   "k_astra = -k_qdlib verified": 128,
+   "zero pair skipped": 1
+  },
+  "q=16760833 n=8 random [-9,9] seed 20261214 count 20000": {
+   "classification agrees": 20000,
+   "both refuse, d even": 5046,
+   "converted": 14489,
+   "converted with d > 1": 2095,
+   "k_astra = -k_qdlib verified": 2095,
+   "both refuse, d odd": 465,
+   "qdlib certificate with >= 2 moduli": 13,
+   "Astra tries > 2": 153
+  },
+  "q=16760833 n=16 random [-9,9] seed 20261215 count 2000": {
+   "classification agrees": 2000,
+   "both refuse, d even": 481,
+   "converted": 1514,
+   "converted with d > 1": 57,
+   "k_astra = -k_qdlib verified": 57,
+   "both refuse, d odd": 5
+  }
+ }
+}

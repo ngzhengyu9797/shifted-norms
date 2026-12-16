@@ -1,0 +1,25 @@
++ export ARCHIVE=/home/ubuntu/repos/ro FALCON_PY=/home/ubuntu/repos/falcon.py
++ ARCHIVE=/home/ubuntu/repos/ro
++ FALCON_PY=/home/ubuntu/repos/falcon.py
++ python3 search.py
++ python3 example.py
++ python3 norm_fixture.py
++ python3 small.py
++ python3 lift.py
++ python3 report.py
+++ mktemp -d
++ export PYTHONPATH=/home/ubuntu/repos/ro/puncture/burn/ibe/extract:/home/ubuntu/repos/falcon.py OPENBLAS_NUM_THREADS=1 KEYDIR2048=/tmp/tmp.xC6QT9r2lI P2_VERIFY=1
++ PYTHONPATH=/home/ubuntu/repos/ro/puncture/burn/ibe/extract:/home/ubuntu/repos/falcon.py
++ OPENBLAS_NUM_THREADS=1
++ KEYDIR2048=/tmp/tmp.xC6QT9r2lI
++ P2_VERIFY=1
++ Q2048=16760833
++ python3 crosscheck.py
++ SETUP_N=2048
++ Q2048=16760833
++ python3 setup_check.py
++ SETUP_N=2048
++ Q2048=8380417
++ python3 setup_check.py
++ echo DONE
+DONE

@@ -1,0 +1,27 @@
+Literature opened in the second pass. sha256 of the PDF as downloaded on 2026-12-14; text extracted with pdftotext -layout.
+URL column: a URL is listed only where a re-download reproduced the hash, or where it was fetched in this part of the session.
+2447c746a97eaa6bcc6c7ca935720c3b14c55b3905e66693dd84fa1a2609975b  pornin_prest_2019.pdf
+    Pornin, Prest. More Efficient Algorithms for the NTRU Key Generation using the Field Norm. PKC 2019; ePrint 2019/015
+    https://tprest.github.io/pdf/pub/ntru-gen.pdf (hash reproduced)
+f887f3f9f367c664fb36639a830bf24390f19b3505abeac2e2c076fd1ad6c6f3  falcon_spec.pdf
+    Falcon: Fast-Fourier Lattice-based Compact Signatures over NTRU, specification v1.2, 01/10/2020
+    https://falcon-sign.info/falcon.pdf (hash reproduced)
+4c6937c4e1e4bcad0953c1231b483fb9a22cb2d5e8850926787601a948c653b4  modfalcon_2019_1456.pdf
+    Chuengsatiansup, Prest, Stehle, Wallet, Xagawa. ModFalcon. ePrint 2019/1456
+    https://tprest.github.io/pdf/pub/modfalcon.pdf (hash reproduced)
+0c361701dbc39786deeafc40a97c64b3a64ad88b48ec588ee000dcb0f62dc403  stehle_steinfeld_journal.pdf
+    Stehle, Steinfeld. Making NTRUEncrypt and NTRUSign as Secure as Standard Worst-Case Problems over Ideal Lattices (journal version; ePrint 2013/004)
+    https://users.monash.edu.au/~rste/NTRU_journal_v5_3.pdf
+1f0a946c4219261be450e03c35ab1c4f1b765216c8e8f2af06ca60dea8024d89  modlip_rerandomization.pdf
+    Anonymous authors. Fast Re-Randomization and Galois-Derived Multi-Challenge Proofs for Module-LIP. PDF creation date 2026-07-28. Unrefereed; provenance not verified
+    https://harylo.github.io/files/preprints/fast-rerandomization-and-galois-derived-multi-challenge-proofs.pdf
+9f38d14b859cf5d0557970828d6bec472bd6cc232c56b213775a7bb65c90b304  pernet_stein_hnf.pdf
+    Pernet, Stein. Fast Computation of Hermite Normal Forms of Random Integer Matrices. Preprint 2009
+    https://www.wstein.org/papers/hnf/hnf.pdf
+0b01c8f1755378c216c563c7d75e05edbf1c3a95843524f4ede6f0216a1cb159  cohen_advanced_topics.pdf
+    H. Cohen. Advanced Topics in Computational Number Theory. GTM 193, Springer 2000. Chapter 1
+    download URL not retained in my log
+4c74fe7a06cc98505971f476c656d30da76ab74fbef3693557f8849f8c7530f6  conrad_primvector.pdf
+    K. Conrad. Primitive vectors and SL_n. Expository note
+    https://kconrad.math.uconn.edu/blurbs/gradnumthy/primvector.pdf (hash reproduced)
+Not obtained (eprint.iacr.org returned HTML error pages): ePrint 2023/290, 2025/1239, 2019/1468, 2013/004 (ePrint copy).

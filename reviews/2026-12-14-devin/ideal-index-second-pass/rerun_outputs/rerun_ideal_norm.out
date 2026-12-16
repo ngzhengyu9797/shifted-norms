@@ -1,0 +1,5 @@
+2 28561 equalities, index 1 18904 index >1 9656 zero ideal 1 missed by 0,1,-1 0
+4 390625 equalities, index 1 280304 index >1 110320 zero ideal 1 missed by 0,1,-1 320
+8 20000 equalities, index 1 14489 index >1 5511 zero ideal 0 missed by 0,1,-1 153
+8 20000 equalities, index 1 0 index >1 20000 zero ideal 0 missed by 0,1,-1 0
+Gaussian integer example 221 170 325 pair gcds 17 5 13 total 1

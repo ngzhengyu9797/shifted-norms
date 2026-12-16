@@ -1,0 +1,6 @@
+q 8380417 f,g (2346, 343) (-1781, 756) GS/q 1.1174696915439888
+shift 0 gcd 503369729 P2 refused
+shift 1 gcd 12289 P2 refused
+shift -1 gcd 40961 P2 refused
+equation, residual, both orders verified aee292a7f18f924ff9a29afc2d48c92ddbf65619f045ad3079490a4e4d031c42
+{"class": "certified", "cert": {"C0": true, "C1": true, "C2": true, "C3": true, "width_relerr_log2": -45.2355566904343, "centre_bound_log2": -29.41791131971064}}

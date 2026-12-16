@@ -1,0 +1,61 @@
+split primes p = 1 mod 4096, p <= 1e9: 24732 smallest [12289, 40961, 61441, 65537]
+split primes <= 1e6: 42
+toy brute-force check (r<=6, m<=3, K=1,3,5): Bonferroni value >= exact local probability; violations: 0
+
+local values at p = 12289 (uniform law, no parity factor):  t, union (r)_{t+1}/p^{t+1}, beta^(5), exact, union/exact
+  t=1: 2.77597e-02  2.35529e-02  2.35528e-02  ratio 1.1786
+  t=3: 7.69097e-04  5.53823e-04  5.53821e-04  ratio 1.3887
+  t=5: 2.12666e-05  1.30011e-05  1.30010e-05  ratio 1.6358
+  t=9: 1.61651e-08  7.12921e-09  7.12918e-09  ratio 2.2674
+
+non-split primes < 1e6 with p^d <= 2^300: 862 smallest (p,d): [(127, 32), (257, 16), (383, 32), (641, 32), (769, 16)]
+  non-split weight sum t=1: reviewer progression bound 1.5924e-07, enumeration bound 9.8417e-10
+  non-split weight sum t=2: reviewer progression bound 3.5025e-11, enumeration bound 2.3510e-14
+  non-split weight sum t=3: reviewer progression bound 8.1518e-15, enumeration bound 5.9309e-19
+
+Variant A (reviewer's formula re-implemented): m, E_A bound, C_A bound   [compare shifts_bound.txt]
+  1  3.488324143862e-02  3.488324143862e-02
+  2  5.288759711815e-03  4.854197099198e-03
+  3  9.034783335135e-04  7.791311213313e-04
+  4  1.594422196422e-04  1.284861067285e-04
+  5  2.861925065543e-05  2.131298350640e-05
+  6  5.212545941922e-06  3.539322284439e-06
+  7  9.639551543407e-07  5.877223373029e-07
+  8  1.812450150681e-07  9.755833139794e-08
+  9  3.469617945397e-08  1.618671685272e-08
+
+Variant B (A with order-5 Bonferroni at the 42 split primes <= 1e6): m, E_A bound, C_A bound
+  1  3.04496e-02  3.04496e-02
+  2  4.19268e-03  3.83050e-03
+  3  6.58546e-04  5.62821e-04
+  4  1.07400e-04  8.53364e-05
+  5  1.78658e-05  1.30342e-05
+  6  3.02249e-06  1.99412e-06
+  7  5.20342e-07  3.05139e-07
+  8  9.12887e-08  4.66810e-08
+  9  1.63449e-08  7.13880e-09
+
+Variant C (first-pass assembly, exact arithmetic, primes to 1e9 + tails):
+  q=16760833: sum_Q N(Q)^-2 <= 2.500170187e-01   L >= 7.497386e-01
+    m=1: P1 <= 3.042e-02   P2 <= 3.042e-02
+    m=3: P1 <= 6.579e-04   P2 <= 5.623e-04
+    m=5: P1 <= 1.785e-05   P2 <= 1.303e-05
+    m=9: P1 <= 1.633e-08   P2 <= 7.132e-09
+  q=8380417: sum_Q N(Q)^-2 <= 2.500170187e-01   L >= 7.494942e-01
+    m=1: P1 <= 3.043e-02   P2 <= 3.043e-02
+    m=3: P1 <= 6.582e-04   P2 <= 5.625e-04
+    m=5: P1 <= 1.786e-05   P2 <= 1.303e-05
+    m=9: P1 <= 1.634e-08   P2 <= 7.135e-09
+
+Summary (conditional upper bounds; m = 2b+1):
+  b  reviewer E_A / C_A      A(re-impl.)             B (A + Bonferroni-5)     C q=16760833            C q=8380417
+  1   9.035e-04 / 7.792e-04   9.035e-04 / 7.792e-04   6.586e-04 / 5.629e-04   6.579e-04 / 5.623e-04   6.582e-04 / 5.625e-04
+  2   2.862e-05 / 2.132e-05   2.862e-05 / 2.132e-05   1.787e-05 / 1.304e-05   1.785e-05 / 1.303e-05   1.786e-05 / 1.303e-05
+  4   3.470e-08 / 1.619e-08   3.470e-08 / 1.619e-08   1.635e-08 / 7.139e-09   1.633e-08 / 7.132e-09   1.634e-08 / 7.135e-09
+
+ratios A/B (pure effect of Bonferroni order at 42 primes):  m=1: P1 1.1456 P2 1.1456, m=3: P1 1.3719 P2 1.3843, m=5: P1 1.6019 P2 1.6352, m=9: P1 2.1228 P2 2.2674
+ratios B/C at q=16760833 (denominator 0.749 vs L, tails, q removed):  m=3: P1 1.00099 P2 1.00099, m=5: P1 1.00099 P2 1.00099, m=9: P1 1.00099 P2 1.00098
+
+real	0m8.897s
+user	0m8.875s
+sys	0m0.021s

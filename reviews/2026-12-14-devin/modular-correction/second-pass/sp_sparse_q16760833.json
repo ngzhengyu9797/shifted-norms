@@ -1,0 +1,111 @@
+{
+ "q": 16760833,
+ "f": [
+  -1656,
+  1931
+ ],
+ "g": [
+  3111,
+  1160
+ ],
+ "gcd(n(g), n(f + a g)), a = 0, 1, -1": [
+  503369729,
+  12289,
+  40961
+ ],
+ "gcd(n(f), n(f + a g)), a = 1, -1 (other orientation)": [
+  12289,
+  40961
+ ],
+ "combined gcd(n(g), n(f+g), n(f-g))": 1,
+ "f, g units mod q": [
+  true,
+  true
+ ],
+ "f(1), g(1) parity": [
+  1,
+  1
+ ],
+ "first individually usable shift a (gcd(n(g), n(f + a g)) = 1)": 2,
+ "seconds: qdlib tower solve qd": 7.21,
+ "f Gq - g Fq = q d exact": true,
+ "scaled residual max": 0.4996077974335233,
+ "single shift [1]": "refused: residual modulus 12289 after 1 shifts",
+ "single shift [-1]": "refused: residual modulus 40961 after 1 shifts",
+ "qdlib certificate [(a, m_a)]": [
+  [
+   1,
+   40961
+  ],
+  [
+   -1,
+   12289
+  ]
+ ],
+ "order [-1, 1] same output": true,
+ "qdlib certificate, order [-1, 1]": [
+  [
+   -1,
+   12289
+  ],
+  [
+   1,
+   40961
+  ]
+ ],
+ "f G - g F = q exact": true,
+ "residual in [-1/2, 1/2)": true,
+ "max |residual|": 0.4998003985973792,
+ "coefficients equal to -1/2": 0,
+ "exact residual extremes (num/det as floats)": [
+  0.4997307746010148,
+  -0.4998003985973792
+ ],
+ "max |F|, |G|": [
+  3271,
+  2100
+ ],
+ "equal to d = 1 solve on shift a, then reduction": 2,
+ "astra scaled pair identical to qdlib": true,
+ "astra A f + B g = 1 mod d (recomputed with qdlib arithmetic)": true,
+ "k_astra = -k_qdlib": true,
+ "astra (F, G) identical to qdlib (F, G)": true,
+ "digest": "c98982a5046347014a1826bbe36f3fde0f85c8e45754ed155ed1c73fdbe691b3",
+ "digest equals bundled setup_16760833.txt": true,
+ "archive: GS norm test / q": 1.0438036104768778,
+ "archive: f, g invertible mod q": true,
+ "archive ntru_solve refused on shift": [
+  0,
+  1,
+  -1
+ ],
+ "archive n2048.projection of my (F, G) in [-1/2, 1/2)": true,
+ "archive karamul: f G - g F = q": true,
+ "setup v1 on my (F, G)": {
+  "class": "certified",
+  "cert": {
+   "C0": true,
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "width_relerr_log2": -46.02846509321503,
+   "centre_bound_log2": -29.612603301883976
+  }
+ },
+ "seconds: setup v1": 9.4,
+ "setup_v1 SOURCES sha256": {
+  "tree_cert.py": "067b29060eb68404027ac3b80f6f2a6e2e1d7d281159c67ee9f0d184e9d2cc0d",
+  "centre_cert.py": "87876227567c719317a1a978b1d655f3783d42848ec8f1a3940caacaeaffc083"
+ },
+ "setup_v1.py sha256": "94cae46252651779faa18de76e51c4ed7ca43b910399c998707b4c1b2454eb25",
+ "versions": {
+  "python": "3.10.12",
+  "gmpy2": "2.3.2",
+  "gmp": "GMP 6.3.0",
+  "numpy": "2.2.6",
+  "python-flint": "0.9.0",
+  "qdlib sha256": "2922009f702d6c6e3833bd07110f056f95e209a2ad7fc8fda0908c2b1b2bd9a8",
+  "lift.py sha256": "8fec24848884b6dd69de15f399bdb43334de4295d87caacc19f4e411c602ca18",
+  "mpmath": "1.4.1"
+ }
+}

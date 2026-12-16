@@ -1,0 +1,10 @@
+shifts_bound exit 0
+independent_count exit 0
+independent_count_vs_orig exit 0
+ideal_norm exit 0
+statistics_check exit 0
+corrected_model exit 0
+replay exit 0
+shear_test exit 0
+bezout exit 0
+done

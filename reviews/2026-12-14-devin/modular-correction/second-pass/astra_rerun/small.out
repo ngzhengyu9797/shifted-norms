@@ -1,0 +1,3 @@
+2 {'even_rejection': 7224, 'original': 17688, 'odd_rejection': 2432, 'recovered': 1216, 'zero': 1}
+4 {'even_rejection': 1680, 'original': 4592, 'odd_rejection': 160, 'recovered': 128, 'zero': 1}
+8 {'even_rejection': 5046, 'original': 12394, 'recovered': 2095, 'odd_rejection': 465, 'required_more_than_two_extra_shifts': 153}

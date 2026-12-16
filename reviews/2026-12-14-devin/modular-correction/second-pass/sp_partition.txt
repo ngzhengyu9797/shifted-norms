@@ -1,0 +1,12 @@
+103 rows: every frozen-qdlib digest equals bundled results.jsonl; every row: exact equation, residual in [-1/2, 1/2),
+  and equality with my own d = 1 solve on one usable shift followed by one exact reduction (shift used: {-1: 13, 1: 90})
+class A (12, P3 twelve = archive p4_refusals_summary 'solvable'): digest equals pinned-solver P4 route (crosscheck.py rerun, FLINT multiplication)
+class B (4, prior_bezout.txt): digest equals recorded full-adjugate digest; also equals my d = 1 solve on (f, f+g)
+class C (87): no Astra-side output comparison; my shift-route comparison only
+rows with a second route through (f, f+g): 94
+qdlib certificate lengths: {1: 103}
+astra tries: {2: 9, 1: 94}
+rows with gcd(n(g),n(f+g)) > 1 and gcd(n(g),n(f-g)) > 1: 0
+naive division by d exact (no correction needed): 0
+d values: {12289: 82, 114689: 1, 151019521: 1, 147457: 3, 249857: 1, 471041: 1, 61441: 2, 40961: 10, 331777: 1, 503369729: 1}
+ALL ASSERTIONS PASSED
