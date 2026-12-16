@@ -1,0 +1,13 @@
+Upper joint probability for a deep split square and U 0.000000285643319
+Upper conditional probability of a deep split square given U 0.000000381366247
+q 16760833
+Lower joint probability for the selected simple pattern and U 0.000096096847687
+Upper fraction deep given U and some split square 0.002972452540
+Lower percentage with only valuation one at all split squares 99.70275
+q 8380417
+Lower joint probability for the selected simple pattern and U 0.000096061606857
+Upper fraction deep given U and some split square 0.002973543004
+Lower percentage with only valuation one at all split squares 99.70264
+m 3 upper conditional given U for one deep split blocker 0.00000025144052569332
+m 5 upper conditional given U for one deep split blocker 0.00000001039957576460
+m 9 upper conditional given U for one deep split blocker 0.00000000001317165811
