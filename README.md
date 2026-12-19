@@ -1,6 +1,8 @@
 # Shifted norms and the NTRU equation
 
-**Research draft · 14 December 2026 · Open for independent review**
+[![Reproduce arithmetic checks](https://github.com/ngzhengyu9797/shifted-norms/actions/workflows/checks.yml/badge.svg)](https://github.com/ngzhengyu9797/shifted-norms/actions/workflows/checks.yml)
+
+**Research draft · last updated 19 December 2026 · Open for independent review**
 
 When a recursive solver rejects two polynomials, can their equation still have an integral solution? This repository studies that question in power-of-two cyclotomic rings. It connects an ideal-index formula, a way to combine several tests and an exact correction of a scaled solution.
 
@@ -86,6 +88,31 @@ A degree-2048 setup trial recorded 113 solver refusals. A parity check ruled out
 - **Evidence and limits:** An existing technique applied to a particular Python implementation. Timings cover the solve only.
 
 These seven entries are related results. They do not constitute seven independent novelty claims.
+
+## Later drafts and independent readings
+
+Work after 14 December is kept apart from the seven findings above, with its own evidence labels.
+
+| Topic | Draft | Independent AI reading |
+|---|---|---|
+| Termination and integer sizes of the exact scaled solve | [termination.md](research/prior-audit/termination.md) | [report §3](reviews/2026-12-16-devin/CONSOLIDATED_REPORT.md) |
+| Which fixed integer shift lists recover the ideal index | [shift-sets.md](research/prior-audit/shift-sets.md) | [report §4](reviews/2026-12-16-devin/CONSOLIDATED_REPORT.md) |
+| Two-sided short-shift probabilities | [bounds.md](research/prior-audit/bounds.md) | [report §5](reviews/2026-12-16-devin/CONSOLIDATED_REPORT.md) |
+| Local orders behind repeated prime factors | [local-orders.md](research/local-orders/local-orders.md) | [report §6](reviews/2026-12-16-devin/CONSOLIDATED_REPORT.md) |
+| Findings 1–5 above | [docs/](docs/) | [14 December report](reviews/2026-12-14-devin/CONSOLIDATED_REPORT.md) |
+
+Each reader froze a derivation of its own before seeing the draft it audited. The readers found no mathematical error, asked for a few wording corrections that are not yet applied, and proved some tighter bounds that no second reader has checked. All readings are automated. The [review index](reviews/README.md) explains what each reading does and does not cover, and lists the open questions, including every statement about the distribution after the Gram–Schmidt filter.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| [`demo.py`](demo.py) | The worked example above, standard library only |
+| [`docs/`](docs/) | Proof notes for the seven findings, the research history and prior work |
+| [`experiments/`](experiments/) | Scripts and recorded outputs behind the numerical tables |
+| [`research/`](research/) | Later drafts: termination, shift sets, two-sided bounds, local orders |
+| [`reviews/`](reviews/) | Independent AI readings, preserved as submitted with their checksums |
+| [`tests/`](tests/), [`verify.py`](verify.py) | The checks run by the workflow |
 
 ## Central claim
 
