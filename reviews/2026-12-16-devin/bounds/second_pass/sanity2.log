@@ -1,0 +1,4 @@
+m 3 {'E': ('6.385578579940403e-04', 'width<1.445e-53'), 'C': ('5.620551865062584e-04', 'width<1.396e-53'), 'D': ('7.650267148778186e-05', 'width<4.908e-55')} agrees with audit.py enclosure
+m 5 {'E': ('1.671048101473183e-05', 'width<1.451e-53'), 'C': ('1.301650453682710e-05', 'width<1.393e-53'), 'D': ('3.693976477904728e-06', 'width<5.773e-55')} agrees with audit.py enclosure
+m 9 {'E': ('1.333667086393926e-08', 'width<1.475e-53'), 'C': ('7.129144490728413e-09', 'width<1.395e-53'), 'D': ('6.207526373210851e-09', 'width<8.024e-55')} agrees with audit.py enclosure
+All 9 values (E,C,D; m=3,5,9) of the 42-prime local model agree between the two algorithms.

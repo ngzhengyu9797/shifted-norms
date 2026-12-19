@@ -1,0 +1,98 @@
+N | category | count | max bits any integer | max bits final F,G | max bits z (top) | master bound bits (min over inputs) | max ratio
+2 | random b=1 | 29 | 26 | 24 | 3 | 5 | 0.9231
+2 | random b=1024 | 30 | 66 | 16 | 22 | 57 | 0.7097
+2 | random b=2 | 30 | 28 | 24 | 5 | 11 | 0.7895
+2 | random b=7 | 30 | 37 | 21 | 8 | 10 | 0.7447
+2 | signs b=1 | 5 | 26 | 23 | 3 | 13 | 0.7429
+2 | signs b=1024 | 5 | 46 | 33 | 23 | 73 | 0.6164
+2 | signs b=2 | 5 | 28 | 24 | 5 | 19 | 0.6829
+2 | signs b=7 | 5 | 32 | 26 | 8 | 29 | 0.6154
+2 | special | 25 | 29 | 25 | 5 | 4 | 0.9231
+4 | random b=1 | 30 | 29 | 24 | 6 | 19 | 0.5778
+4 | random b=1024 | 30 | 108 | 17 | 44 | 141 | 0.6452
+4 | random b=2 | 30 | 37 | 25 | 10 | 34 | 0.6207
+4 | random b=7 | 30 | 49 | 25 | 16 | 52 | 0.5875
+4 | signs b=1 | 5 | 28 | 24 | 4 | 35 | 0.4912
+4 | signs b=1024 | 5 | 93 | 55 | 24 | 155 | 0.6
+4 | signs b=2 | 5 | 32 | 28 | 6 | 47 | 0.4638
+4 | signs b=7 | 5 | 40 | 33 | 9 | 69 | 0.5072
+4 | special | 25 | 32 | 28 | 6 | 5 | 0.8889
+8 | random b=1 | 30 | 42 | 26 | 15 | 63 | 0.42
+8 | random b=1024 | 30 | 194 | 17 | 91 | 297 | 0.5906
+8 | random b=2 | 30 | 52 | 22 | 21 | 87 | 0.4771
+8 | random b=7 | 30 | 82 | 25 | 35 | 128 | 0.497
+8 | signs b=1 | 5 | 35 | 29 | 9 | 91 | 0.3297
+8 | signs b=1024 | 5 | 192 | 99 | 30 | 331 | 0.5801
+8 | signs b=2 | 5 | 49 | 39 | 12 | 115 | 0.4174
+8 | signs b=7 | 5 | 77 | 52 | 16 | 158 | 0.4843
+8 | special | 25 | 38 | 35 | 10 | 7 | 0.8571
+16 | random b=1 | 30 | 72 | 23 | 36 | 181 | 0.352
+16 | random b=1024 | 30 | 385 | 12 | 190 | 639 | 0.5688
+16 | random b=2 | 30 | 98 | 22 | 49 | 213 | 0.4025
+16 | random b=7 | 30 | 153 | 29 | 76 | 289 | 0.4637
+16 | signs b=1 | 5 | 78 | 36 | 25 | 225 | 0.3467
+16 | signs b=1024 | 5 | 400 | 186 | 45 | 705 | 0.5674
+16 | signs b=2 | 5 | 111 | 51 | 27 | 273 | 0.4029
+16 | signs b=7 | 5 | 165 | 78 | 29 | 359 | 0.4583
+16 | special | 25 | 67 | 47 | 18 | 9 | 0.8276
+32 | random b=1 | 10 | 161 | 22 | 80 | 453 | 0.3427
+32 | random b=1024 | 10 | 779 | 13 | 389 | 1398 | 0.5544
+32 | random b=2 | 10 | 228 | 20 | 114 | 554 | 0.387
+32 | random b=7 | 10 | 324 | 18 | 162 | 690 | 0.4434
+32 | signs b=1 | 5 | 183 | 59 | 62 | 539 | 0.3377
+32 | signs b=1024 | 5 | 824 | 361 | 82 | 1499 | 0.5497
+32 | signs b=2 | 5 | 247 | 83 | 63 | 635 | 0.389
+32 | signs b=7 | 5 | 367 | 138 | 68 | 808 | 0.4542
+32 | special | 25 | 134 | 73 | 34 | 11 | 0.8
+64 | random b=1 | 10 | 398 | 28 | 199 | 1134 | 0.3401
+64 | random b=1024 | 10 | 1620 | 13 | 807 | 2971 | 0.5393
+64 | random b=2 | 10 | 503 | 21 | 251 | 1297 | 0.3773
+64 | random b=7 | 10 | 709 | 27 | 355 | 1606 | 0.4305
+64 | signs b=1 | 5 | 432 | 82 | 151 | 1261 | 0.3388
+64 | signs b=1024 | 5 | 1709 | 712 | 173 | 3181 | 0.5373
+64 | signs b=2 | 5 | 561 | 156 | 157 | 1453 | 0.3814
+64 | signs b=7 | 5 | 790 | 259 | 159 | 1800 | 0.4389
+64 | special | 25 | 267 | 123 | 66 | 13 | 0.7742
+{
+ "correction_checked_vs_master": 459,
+ "even_d_no_cert(and_not_unit)": 296,
+ "final_F_bits_max": 712,
+ "gcdext_normalised": 829,
+ "inputs": 830,
+ "max_ratio_bits_vs_master": 0.9230727497232286,
+ "max_tries_over_n-1": 1.0,
+ "noncentered_rep_fails": 25,
+ "odd_d_nonunit_no_cert": 74,
+ "odd_d_unit_corrected": 459,
+ "worst_slack_bits[random]": {
+  "A coeff": 0.5003705452165548,
+  "B=adj(D)/C coeff": 0.0,
+  "D coeff": -5.684341886080802e-14,
+  "E'_n (lifted, per embedding)": -3.552713678800501e-15,
+  "E_n (reduced, per embedding)": 7.105427357601002e-15,
+  "F,G lifted coeff": -8.881784197001252e-16,
+  "F_n,G_n reduced coeff": 3.552713678800501e-15,
+  "adj/norm internals (all sublevels)": -7.105427357601002e-15,
+  "b multiplier": 1.3219280948873624,
+  "d": 0.0,
+  "f_n,g_n coeff": 0.0,
+  "numerator A*B": 2.0,
+  "z denominator": 0.0
+ },
+ "worst_slack_bits[special]": {
+  "A coeff": 0.5722561396498236,
+  "B=adj(D)/C coeff": 0.0,
+  "D coeff": -1.1368683772161603e-13,
+  "E'_n (lifted, per embedding)": 0.0,
+  "E_n (reduced, per embedding)": 7.105427357601002e-15,
+  "F,G lifted coeff": 0.0,
+  "F_n,G_n reduced coeff": 3.552713678800501e-15,
+  "adj/norm internals (all sublevels)": -8.881784197001252e-16,
+  "b multiplier": 2.169925001442312,
+  "d": 0.0,
+  "f_n,g_n coeff": 0.0,
+  "numerator A*B": 2.9999999999999982,
+  "z denominator": 0.0
+ },
+ "zero_pair_raises": 1
+}

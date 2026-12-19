@@ -1,0 +1,11 @@
+N2: pairs=28560 violations_of_theorem=0 failure_primes_not_deficient=0
+  A=(0,) predicted=BAD deficient=[] fail=1824 fail_coprime=1216
+  A=(0, 5) predicted=BAD deficient=[5] fail=1280 fail_coprime=832
+  A=(0, 10) predicted=BAD deficient=[5] fail=1280 fail_coprime=832
+  A=(0, 13) predicted=BAD deficient=[13] fail=288 fail_coprime=160
+  A=(0, 15) predicted=BAD deficient=[5] fail=1280 fail_coprime=832
+  A=(0, 17) predicted=BAD deficient=[17] fail=128 fail_coprime=96
+  A=(0, 20) predicted=BAD deficient=[5] fail=1280 fail_coprime=832
+  A=(0, 5, 10) predicted=BAD deficient=[5] fail=1280 fail_coprime=832
+  A=(0, 13, 26) predicted=BAD deficient=[13] fail=288 fail_coprime=160
+  15 sets predicted good, all with fail=0

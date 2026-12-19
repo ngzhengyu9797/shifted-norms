@@ -1,0 +1,220 @@
+{
+ "N": 2048,
+ "q": 8380417,
+ "inputs": "inputs_q8380417.json",
+ "python": "3.10.12",
+ "gmpy2": "2.3.2",
+ "gmp": "GMP 6.3.0",
+ "numpy": "2.2.6",
+ "qdlib sha256": "2922009f702d6c6e3833bd07110f056f95e209a2ad7fc8fda0908c2b1b2bd9a8",
+ "results": {
+  "pm1": {
+   "sha256 (f, g)": "41caf796b876615cd8cbdd3971c68ffb41fae3c0879e695ab4255df54b1a6575",
+   "f, g units mod q": [
+    true,
+    true
+   ],
+   "f(1), g(1) parity": [
+    0,
+    1
+   ],
+   "gcd(n(f), n(g))": 12289,
+   "gcd(n(f+g), n(g))": 12289,
+   "gcd(n(f-g), n(g))": 12289,
+   "refused by: plain tower / h = f+g / h = f-g": [
+    true,
+    true,
+    true
+   ],
+   "seconds: tower solve of determinant qd": 7.86,
+   "f Gq - g Fq = q d exact": true,
+   "(Fq, Gq) residual in [-1/2, 1/2): max |.|": 0.4999511630674168,
+   "naive division of (Fq, Gq) by d exact": false,
+   "converted": true,
+   "seconds: modular conversion": 0.04,
+   "certificate [(a, m_a)]": [
+    [
+     2,
+     12289
+    ]
+   ],
+   "certificate verified with exact norms": true,
+   "f G - g F = q exact": true,
+   "(F, G) residual in [-1/2, 1/2)": true,
+   "max |residual|": 0.4995638248057666,
+   "coefficients equal to -1/2": 0,
+   "fixed by one more exact reduction": true,
+   "max |F|, |G| coefficient": [
+    2349,
+    2666
+   ],
+   "max |f|, |g| coefficient": [
+    184,
+    214
+   ],
+   "equal to second tower solve on h = f + a g, then reduction": {
+    "a": 2,
+    "seconds": 13.2
+   },
+   "sha256 (F, G)": "d55bad15f873a6eb2e2757421cfa86d6a59ed1044aa5c0b9ffd97cfd7eaaad13"
+  },
+  "deep": {
+   "sha256 (f, g)": "7953fdfde8d3e5ecb621c54d271b02672adf0012f4a901b2e7bc6f5484157303",
+   "f, g units mod q": [
+    true,
+    true
+   ],
+   "f(1), g(1) parity": [
+    1,
+    1
+   ],
+   "gcd(n(f), n(g))": 12289,
+   "gcd(n(f+g), n(g))": 12289,
+   "gcd(n(f-g), n(g))": 12289,
+   "refused by: plain tower / h = f+g / h = f-g": [
+    true,
+    true,
+    true
+   ],
+   "seconds: tower solve of determinant qd": 7.82,
+   "f Gq - g Fq = q d exact": true,
+   "(Fq, Gq) residual in [-1/2, 1/2): max |.|": 0.4996188343668552,
+   "naive division of (Fq, Gq) by d exact": false,
+   "converted": true,
+   "seconds: modular conversion": 0.04,
+   "certificate [(a, m_a)]": [
+    [
+     3,
+     12289
+    ]
+   ],
+   "certificate verified with exact norms": true,
+   "f G - g F = q exact": true,
+   "(F, G) residual in [-1/2, 1/2)": true,
+   "max |residual|": 0.4999364206230494,
+   "coefficients equal to -1/2": 0,
+   "fixed by one more exact reduction": true,
+   "max |F|, |G| coefficient": [
+    2419,
+    2680
+   ],
+   "max |f|, |g| coefficient": [
+    184,
+    193
+   ],
+   "equal to second tower solve on h = f + a g, then reduction": {
+    "a": 3,
+    "seconds": 13.09
+   },
+   "sha256 (F, G)": "7b03b262a5228f5d8650495c2882700c4c3aa7f5d3c9b0fcd196fa310e8a1f07"
+  },
+  "crt": {
+   "sha256 (f, g)": "451b5c113b3b6ac831d39a4271b6b148c8bd0b6888e47103210893220f9e641b",
+   "f, g units mod q": [
+    true,
+    true
+   ],
+   "f(1), g(1) parity": [
+    1,
+    0
+   ],
+   "gcd(n(f), n(g))": 503369729,
+   "gcd(n(f+g), n(g))": 12289,
+   "gcd(n(f-g), n(g))": 40961,
+   "refused by: plain tower / h = f+g / h = f-g": [
+    true,
+    true,
+    true
+   ],
+   "seconds: tower solve of determinant qd": 7.27,
+   "f Gq - g Fq = q d exact": true,
+   "(Fq, Gq) residual in [-1/2, 1/2): max |.|": 0.49965716597706666,
+   "naive division of (Fq, Gq) by d exact": false,
+   "converted": true,
+   "seconds: modular conversion": 0.04,
+   "certificate [(a, m_a)]": [
+    [
+     1,
+     40961
+    ],
+    [
+     -1,
+     12289
+    ]
+   ],
+   "certificate verified with exact norms": true,
+   "f G - g F = q exact": true,
+   "(F, G) residual in [-1/2, 1/2)": true,
+   "max |residual|": 0.49948542548504543,
+   "coefficients equal to -1/2": 0,
+   "fixed by one more exact reduction": true,
+   "max |F|, |G| coefficient": [
+    2398,
+    2166
+   ],
+   "max |f|, |g| coefficient": [
+    162,
+    188
+   ],
+   "equal to second tower solve on h = f + a g, then reduction": {
+    "a": 2,
+    "seconds": 12.63
+   },
+   "sha256 (F, G)": "f8a990aacd42d2fd144192104f8375e0df40440c981ed5a75e3896e5ce484891"
+  },
+  "common": {
+   "sha256 (f, g)": "6e5baa4d7ac2b22d6e0870fd2637fd8d86d6f7751ba410ed65c31cd57c313362",
+   "f, g units mod q": [
+    true,
+    true
+   ],
+   "f(1), g(1) parity": [
+    1,
+    1
+   ],
+   "gcd(n(f), n(g))": 12289,
+   "gcd(n(f+g), n(g))": 12289,
+   "gcd(n(f-g), n(g))": 12289,
+   "refused by: plain tower / h = f+g / h = f-g": [
+    true,
+    true,
+    true
+   ],
+   "seconds: tower solve of determinant qd": 7.39,
+   "f Gq - g Fq = q d exact": true,
+   "(Fq, Gq) residual in [-1/2, 1/2): max |.|": 0.4999741176402705,
+   "naive division of (Fq, Gq) by d exact": false,
+   "converted": false,
+   "refusal": "residual modulus 12289 after 2047 shifts",
+   "seconds: modular conversion": 9.89,
+   "witness": "f(z) = g(z) = 0 mod 12289 at z = 10932 (exact evaluation)"
+  },
+  "even": {
+   "sha256 (f, g)": "220aa83795a67d93877b7ff5652f939e639485ca0b78b538a49d8395bbfa2b15",
+   "f, g units mod q": [
+    true,
+    true
+   ],
+   "f(1), g(1) parity": [
+    0,
+    0
+   ],
+   "gcd(n(f), n(g))": 24578,
+   "gcd(n(f+g), n(g))": 2,
+   "gcd(n(f-g), n(g))": 2,
+   "refused by: plain tower / h = f+g / h = f-g": [
+    true,
+    true,
+    true
+   ],
+   "seconds: tower solve of determinant qd": 7.3,
+   "f Gq - g Fq = q d exact": true,
+   "(Fq, Gq) residual in [-1/2, 1/2): max |.|": 0.4997564134926404,
+   "naive division of (Fq, Gq) by d exact": false,
+   "converted": false,
+   "refusal": "d even: f and g both lie in the prime (2, x + 1)",
+   "seconds: modular conversion": 0.0,
+   "witness": "f(1), g(1) both even"
+  }
+ }
+}

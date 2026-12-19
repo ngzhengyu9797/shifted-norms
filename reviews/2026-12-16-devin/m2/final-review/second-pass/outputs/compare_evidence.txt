@@ -1,0 +1,7 @@
+Independent first-pass vs supplied log: 104 incidences 224 local orders, roots, lifts and digits all match
+local-orders/root_log.json byte-identical reproduction 567f7142766069c34e7e197c9f6e51e314a1467125787d478df995fd9daa59ad
+prior-audit/shift_data.json byte-identical reproduction 66b3067493b5a3a1d683bcc1e2c37d3e608e2124bd8e911171362cd0ce80730c
+Twelve pinned original-Karatsuba solves reproduced; all non-timing fields identical
+Four full-adjugate solves reproduced; all non-timing fields identical
+Upstream research manifest verified: 27 files
+Done

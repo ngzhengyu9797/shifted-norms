@@ -1,0 +1,2 @@
+Pinned Karatsuba with a shifted solve, 12 digest matches. Negative shifts 4
+Full adjugate with scalar Bezout, 4 digest matches at exactly the 4 differences for +1

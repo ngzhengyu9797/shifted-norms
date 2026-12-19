@@ -1,0 +1,17 @@
+q=8380417 sigma=52.922299 samples=2000000 seed=20261214 numpy=2.2.6
+p=12289:
+  E_p (no common root): observed 1999977  expected 1999972.9
+  Z>=1 | E_p: observed 307441  expected 306998.6  (sd 554.1)
+  histogram of Z | E_p (0..6, >=7): [1692536, 282604, 23531, 1243, 62, 1, 0, 0]
+  G(1) | E_p: observed 47616  expected 47105.172  (sd 217.037)
+  G(3) | E_p: observed 1097  expected 1107.631  (sd 33.281)
+  G(5) | E_p: observed 17  expected 26.002  (sd 5.099)
+  G(9) | E_p: observed 0  expected 0.014  (sd 0.119)
+p=40961:
+  E_p (no common root): observed 2000000  expected 1999997.6
+  Z>=1 | E_p: observed 97447  expected 97537.7  (sd 312.3)
+  histogram of Z | E_p (0..6, >=7): [1902553, 94981, 2435, 31, 0, 0, 0, 0]
+  G(1) | E_p: observed 4757  expected 4754.589  (sd 68.954)
+  G(3) | E_p: observed 15  expected 11.282  (sd 3.359)
+  G(5) | E_p: observed 0  expected 0.027  (sd 0.163)
+  G(9) | E_p: observed 0  expected 0.000  (sd 0.000)

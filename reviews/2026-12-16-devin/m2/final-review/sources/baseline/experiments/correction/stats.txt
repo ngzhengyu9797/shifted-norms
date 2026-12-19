@@ -1,0 +1,11 @@
+norm_pass 12 shift counts {2: 4, 1: 8}
+medians in ms for scaled solve and correction 1234.662 18.513
+filtered_16760833 42 shift counts {1: 38, 2: 4}
+medians in ms for scaled solve and correction 1174.4 12.275
+filtered_8380417 49 shift counts {1: 48, 2: 1}
+medians in ms for scaled solve and correction 1091.019 11.854
+all 103 shift counts {2: 9, 1: 94}
+medians in ms for scaled solve and correction 1133.979 12.239
+prior full-adjugate digests matched 4
+P4 method digests matched 12
+other gcds {12289: 82, 114689: 1, 151019521: 1, 147457: 3, 249857: 1, 471041: 1, 61441: 2, 40961: 10, 331777: 1, 503369729: 1}

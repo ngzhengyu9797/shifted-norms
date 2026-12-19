@@ -1,0 +1,7 @@
+p4 {'minus': 13, 'plus': 15, 'both': 75}
+correction {'minus': 9, 'plus': 15, 'both': 79}
+extra successes for +1 4 [('filtered_16760833', 45566, 331777, 12289), ('filtered_16760833', 55671, 12289, 65537), ('filtered_8380417', 22170, 12289, 557057), ('filtered_8380417', 32140, 40961, 12289)]
+extra successes for -1 0 []
+sparse 16760833 P4 gcds for 0,+1,-1,+2 [503369729, 12289, 40961, 1]
+sparse 8380417 P4 gcds for 0,+1,-1,+2 [503369729, 12289, 40961, 1]
+Gaussian demo 1

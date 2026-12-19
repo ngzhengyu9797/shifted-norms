@@ -1,0 +1,2 @@
+nonsplit(t), t=1..9: identical rationals; split_tail(t), t=2..9: identical rationals
+split_tail(1): repo - first pass in [0, 2^-120) (rounding denominators 2^144 vs 2^160)

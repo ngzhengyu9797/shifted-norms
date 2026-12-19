@@ -1,0 +1,12 @@
+n(g) = 9 (det: 9 , PARI: 9 )
+n(f+0g) = 9 9 9
+n(f+3g) = 1296 1296 1296
+n(f+6g) = 15129 15129 15129
+n(f+9g) = 69696 69696 69696
+n(f+1g) = 64 64 64
+index own HNF = 1  PARI = 1
+G_A = 9  criterion good(A) = False  deficient = [3]  r_3 = 2
+g - f = [0, 2, 0, 0] (= 2X, not a unit: coprimality is not immediate)
+  mod 3, P = (3, x**2 + x - 1 ):  f mod P = x   g mod P = 0
+  mod 3, P = (3, x**2 - x - 1 ):  f mod P = 0   g mod P = -x
+split primes p = 1 mod 8 below 200 where A has < 4 classes: []

@@ -1,0 +1,21 @@
+[1] Fourier budget
+  q=16760833 W<=2^1024: ||z/D||^2 >= 0.5000; log2(max character) <= -76513; log2(relative error W*max) <= -75489
+  q=16760833 W<=2^2048: ||z/D||^2 >= 0.2500; log2(max character) <= -36634; log2(relative error W*max) <= -34586
+  q=16760833: sigma=74.843431  1/(sigma sqrt(2pi))=0.005330;  1/2^14+that=0.005391 (<1/128=0.007812);  1/64+that=0.020955 (<1/32);  1/64+2*that=0.026286 (<1/32=0.031250)
+    P(some |coef|>1024) <= 2*2048*erfc(13.689/sqrt2): log2 = -127.3
+  q=8380417 W<=2^1024: ||z/D||^2 >= 0.5000; log2(max character) <= -36634; log2(relative error W*max) <= -35610
+  q=8380417 W<=2^2048: ||z/D||^2 >= 0.2500; log2(max character) <= -16694; log2(relative error W*max) <= -14646
+  q=8380417: sigma=52.922299  1/(sigma sqrt(2pi))=0.007538;  1/2^14+that=0.007599 (<1/128=0.007812);  1/64+that=0.023163 (<1/32);  1/64+2*that=0.030702 (<1/32=0.031250)
+    P(some |coef|>1024) <= 2*2048*erfc(19.359/sqrt2): log2 = -262.9
+  0.75 - 4096/8380417 - 2^-14 - 1.5924e-7 - 2^-55 = 0.7494500471087968
+[2] monomial hitting set vs HNF index
+  N=2 exhaustive |coef|<=3: 2401 equalities (840 with index >1 or zero ideal)
+  N=4 random |coef|<=4 times 1: 20000 equalities (5705 with index >1)
+  N=8 random |coef|<=5 times 1: 5000 equalities (1362 with index >1)
+  N=8 random |coef|<=3 times 6: 2000 equalities (2000 with index >1)
+  N=4 random |coef|<=3 times 2: 3000 equalities (3000 with index >1)
+[3] Gaussian example f=11+10i, g=7-11i
+  n(g) = 170  n(f+ag) for a=-1,0,1: {-1: 457, 0: 221, 1: 325}  gcds with n(g): {-1: 1, 0: 17, 1: 5}  index: 1
+[4] single integer shear from N consecutive integer shifts (Lemma 28/29 mechanism)
+  N=4: 2120 primitive pairs with n(g)>1, integer h found and verified in all; (2 had shifts 0,1,2 all failing individually)
+  N=8: 1142 primitive pairs with n(g)>1, integer h found and verified in all; (18 had shifts 0,1,2 all failing individually)

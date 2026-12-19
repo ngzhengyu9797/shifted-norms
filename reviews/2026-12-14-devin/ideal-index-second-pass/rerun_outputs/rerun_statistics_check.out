@@ -1,0 +1,24 @@
+q 16760833 [fail,pass] x f x g [[[806978, 145344], [146142, 26651]], [[28528, 5341], [5193, 938]]]
+f z -0.16521650381924058 two-sided p 0.8687735756060682 Bonferroni over six 1
+g z 2.241730822846469 two-sided p 0.024978774531642996 Bonferroni over six 0.149872647189858
+both z -0.306806924434456 two-sided p 0.7589903373614215 Bonferroni over six 1
+paired exact among passes 0.15206713670980038
+symmetrized rates fail and pass [0.15322345 0.155125  ] z 1.4634308712724207 p 0.14334951649194297
+exploratory normal 95% difference interval -0.0006452316296350889 0.004448335090170284
+0,1,2 event Pearson test p 0.15738326973687417
+cohort by label on discordant pairs p 0.09051768645967145
+T pass proportions 908 40000 0.0227 post 95% CP (np.float64(0.021262590234406742), np.float64(0.02420726116341331))
+T pre conservative 95% simultaneous-strata inversion per modulus 0.022551135282888553 0.023329132386527382
+unconditioned 95% Wald-style CI at fixed number of passes (first order, descriptive) 0.022664960423955185 0.023208622870397735
+q 8380417 [fail,pass] x f x g [[[811303, 146928], [146958, 26892]], [[28636, 5232], [5189, 943]]]
+f z -0.1454320342504829 two-sided p 0.8843697738459124 Bonferroni over six 1
+g z 0.45509178480856477 two-sided p 0.6490432079853736 Bonferroni over six 1
+both z -0.2316957044679439 two-sided p 0.8167743679492739 Bonferroni over six 1
+paired exact among passes 0.680760210724153
+symmetrized rates fail and pass [0.1535535 0.1538375] z 0.2188807793835946 p 0.826742919273816
+exploratory normal 95% difference interval -0.002259118429556572 0.0028271181354079904
+0,1,2 event Pearson test p 0.9001460168469048
+cohort by label on discordant pairs p 0.6714271800778024
+T pass proportions 915 40000 0.022875 post 95% CP (np.float64(0.02143209286835768), np.float64(0.024387730010085106))
+T pre conservative 95% simultaneous-strata inversion per modulus 0.022290869364612064 0.023062836868736097
+unconditioned 95% Wald-style CI at fixed number of passes (first order, descriptive) 0.022403850029266068 0.022942845292985552

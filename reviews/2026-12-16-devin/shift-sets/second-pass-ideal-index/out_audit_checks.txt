@@ -1,0 +1,15 @@
+(A) shift-sets 2=>3 construction: 524 cases over N=2,4,8,16; always (f,g)=R (own HNF, PARI spot checks) and p | G_A: OK
+(B) r_p checks: 27132 (N,p) pairs, N=2..4096, odd p<20000: lifting formula, k<=max(v2(p-1),v2(p+1))+j, 2r_p<=p+1, r_p<=min(p,N): OK
+    primes where 2 r_p = p+1 is attained for some N in range: [3, 7, 31, 127]
+(C) finite test (|A|>=N and odd primes p <= diam(A)) agrees with all primes < 4000 and with first-pass is_good: 9000 random lists: OK
+(D) N=2, coeffs in [-5,5] (14640 pairs), 91 lists, gcd WITHOUT n(g): predicted good 52, of which violated 0; predicted bad 39, of which a failure appears in the box 39
+(D) N=4, coeffs in [-1,1] (6560 pairs), 52 lists, gcd WITHOUT n(g): predicted good 23, of which violated 0; predicted bad 29, of which a failure appears in the box 10
+(D) N=2, A={0,1}: search for coprime witness without n(g):
+    witness (f,g,gcd(n(f),n(f+g))) = ([-5, -4], [-4, 3], 41)  G with n(g): 1
+(E) N=2: monomial probes + n(g) vs own HNF index on 2000 random pairs (611 with a repeated prime factor in the index): mismatches 0
+(E) N=4: monomial probes + n(g) vs own HNF index on 2000 random pairs (725 with a repeated prime factor in the index): mismatches 0
+(E) N=8: monomial probes + n(g) vs own HNF index on 800 random pairs (232 with a repeated prime factor in the index): mismatches 0
+(E) N=16: monomial probes + n(g) vs own HNF index on 150 random pairs (42 with a repeated prime factor in the index): mismatches 0
+real	0m26.749s
+user	0m26.715s
+sys	0m0.033s

@@ -1,0 +1,4 @@
+{"group": "norm_pass", "seed": 2026121822, "pos": 29, "p": 12289, "exponent": 2, "f": [{"root": 1437, "lift": 14858838, "valuation": 1, "first_nonzero_digit": 1899}, {"root": 6851, "lift": 94300348, "valuation": 1, "first_nonzero_digit": 6791}], "g": [{"root": 1495, "lift": 31707115, "valuation": 1, "first_nonzero_digit": 3726}, {"root": 7808, "lift": 67105748, "valuation": 1, "first_nonzero_digit": 76}], "plus": [], "minus": []}
+NumPy 2.3.5 pair/prime incidences 104
+Local valuations for f and g [(1, 224)]
+Number of distinct places on each side [((1, 1), 90), ((1, 2), 7), ((2, 1), 5), ((2, 2), 1), ((3, 1), 1)]

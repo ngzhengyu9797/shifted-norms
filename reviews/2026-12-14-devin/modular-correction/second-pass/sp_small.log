@@ -1,0 +1,13 @@
+1 2 {'classification agrees': 28560, 'both refuse, d even': 7224, 'converted': 18904, 'both refuse, d odd': 2432, 'converted with d > 1': 1216, 'k_astra = -k_qdlib verified': 1216, 'zero pair skipped': 1}
+1 4 {'classification agrees': 6560, 'both refuse, d even': 1680, 'converted': 4720, 'both refuse, d odd': 160, 'converted with d > 1': 128, 'k_astra = -k_qdlib verified': 128, 'zero pair skipped': 1}
+1 8 {'classification agrees': 20000, 'both refuse, d even': 5046, 'converted': 14489, 'converted with d > 1': 2095, 'k_astra = -k_qdlib verified': 2095, 'both refuse, d odd': 465, 'qdlib certificate with >= 2 moduli': 13, 'Astra tries > 2': 153}
+1 16 {'classification agrees': 2000, 'both refuse, d even': 481, 'converted': 1514, 'converted with d > 1': 57, 'k_astra = -k_qdlib verified': 57, 'both refuse, d odd': 5}
+12289 2 {'classification agrees': 28560, 'both refuse, d even': 7224, 'converted': 18904, 'both refuse, d odd': 2432, 'converted with d > 1': 1216, 'k_astra = -k_qdlib verified': 1216, 'zero pair skipped': 1}
+12289 4 {'classification agrees': 6560, 'both refuse, d even': 1680, 'converted': 4720, 'both refuse, d odd': 160, 'converted with d > 1': 128, 'k_astra = -k_qdlib verified': 128, 'zero pair skipped': 1}
+12289 8 {'classification agrees': 20000, 'both refuse, d even': 5046, 'converted': 14489, 'converted with d > 1': 2095, 'k_astra = -k_qdlib verified': 2095, 'both refuse, d odd': 465, 'qdlib certificate with >= 2 moduli': 13, 'Astra tries > 2': 153}
+12289 16 {'classification agrees': 2000, 'both refuse, d even': 481, 'converted': 1514, 'converted with d > 1': 57, 'k_astra = -k_qdlib verified': 57, 'both refuse, d odd': 5}
+16760833 2 {'classification agrees': 28560, 'both refuse, d even': 7224, 'converted': 18904, 'both refuse, d odd': 2432, 'converted with d > 1': 1216, 'k_astra = -k_qdlib verified': 1216, 'zero pair skipped': 1}
+16760833 4 {'classification agrees': 6560, 'both refuse, d even': 1680, 'converted': 4720, 'both refuse, d odd': 160, 'converted with d > 1': 128, 'k_astra = -k_qdlib verified': 128, 'zero pair skipped': 1}
+16760833 8 {'classification agrees': 20000, 'both refuse, d even': 5046, 'converted': 14489, 'converted with d > 1': 2095, 'k_astra = -k_qdlib verified': 2095, 'both refuse, d odd': 465, 'qdlib certificate with >= 2 moduli': 13, 'Astra tries > 2': 153}
+16760833 16 {'classification agrees': 2000, 'both refuse, d even': 481, 'converted': 1514, 'converted with d > 1': 57, 'k_astra = -k_qdlib verified': 57, 'both refuse, d odd': 5}
+ALL ASSERTIONS PASSED

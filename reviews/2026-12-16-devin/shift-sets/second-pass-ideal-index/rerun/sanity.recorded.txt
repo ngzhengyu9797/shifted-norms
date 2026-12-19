@@ -1,0 +1,5 @@
+Exact local uniform enclosures checked 756
+Positive label count vectors with all truncations checked 19600
+N=4 example. Norm of g, norms at shifts 0,3,6,9, and 1 9 [9, 1296, 15129, 69696, 64]
+Illustrative height cap, bits of absolute value 217138
+Half-open interval check passed for small odd d and projection denominators

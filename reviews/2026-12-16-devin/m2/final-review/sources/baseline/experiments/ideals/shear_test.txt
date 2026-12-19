@@ -1,0 +1,8 @@
+NumPy 2.3.5
+degree 2 exact cross-checks 625
+norm_pass cases 12 (last shear, last alone coprime to norm of g) {(-1, True): 4, (1, True): 8}
+distinct zero counts (f,g), empty intersection {(1, 1): 9, (1, 2): 1, (2, 2): 1, (2, 1): 1}
+filtered_16760833 cases 42 (last shear, last alone coprime to norm of g) {(1, True): 36, (-1, True): 4, (1, False): 2}
+distinct zero counts (f,g), empty intersection {(1, 1): 38, (2, 1): 2, (1, 2): 2}
+filtered_8380417 cases 49 (last shear, last alone coprime to norm of g) {(1, True): 46, (1, False): 2, (-1, True): 1}
+distinct zero counts (f,g), empty intersection {(1, 1): 43, (2, 1): 2, (1, 2): 4, (3, 1): 1}

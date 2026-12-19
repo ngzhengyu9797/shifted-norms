@@ -1,0 +1,120 @@
+=====PAGE 18
+18 Anonymous authors
+A Proof of the Worst-Case Completion Theorem
+This appendix proves Theorem 11. The construction is a zero-failure comparison
+rather than the distribution-preserving protocol API: it converts a collective
+norm condition into one norm-coprime shear and then uses a single field-norm
+solve.
+A.1 The deterministic hitting set
+We assume n≥ 2; the cryptographic parameters are far larger. Recall
+Ahit ={0, 1,X,...,Xn−2}, |Ahit| =n.
+Theorem 27 (Deterministic monomial hitting set). For every primitive
+pair f,g∈OL,
+gcd
+(
+|N(g)|,{|N(f +ag)| :a∈Ahit}
+)
+= 1. (25)
+Equivalently, there is no rational prime p such that p|N(g) and p|N(f + ag)
+for every a∈Ahit.
+Proof. Fix first an odd prime p. With dp = ord2n(p) and rp = n/dp, reduction
+modulo p gives
+OL/pOL ≃
+rp∏
+j=1
+Fpdp.
+For h∈OL, the residue of N(h) modulo p is the determinant of multiplication
+by h on this product. Thus
+p|N(h) ⇐⇒ hj = 0 in at least one component j. (26)
+Let θj be the image of X in component j; it has order 2n. Primitivity ensures
+that (fj,gj)̸= (0, 0). As in (11), write
+ρj =
+{
+−fj/gj, gj ̸= 0,
+∞, gj = 0.
+A component with gj = 0 can witness p|N(g), but primitivity gives fj ̸= 0, so it
+cannot make fj + ajgj vanish for any a. When gj ̸= 0, the equality fj + ajgj = 0
+is equivalent to aj =ρj.
+The component values of the n elements of Ahit are
+0, 1,θj,θ2 j,...,θn−2 j .
+They are distinct: zero is separate from every power, and the displayed powers
+have distinct exponents modulo the order 2n. Consequently, a component with
+=====PAGE 19
+Fast Re-Randomization and Multi-Challenge Proofs for Module-LIP 19
+gj ̸= 0 can cover at most one candidate a, where cover means that f +ag vanishes
+in that component.
+Suppose that p divided N(g) and all N(f + ag). At least one of the rp
+components would be consumed by gj = 0, and that component covers no
+candidate. The remaining at most rp− 1 ≤ n− 1 components could cover at
+most n− 1 of the n candidates, contradicting (26) for all a∈Ahit.
+It remains to consider p = 2. Here
+OL/2OL ≃ F2[X]/((X + 1)n)
+is local. If 2 | N(g), then the residue of g is a nonunit. Primitivity forces the
+residue of f to be a unit. The nonunits form the maximal ideal, so ag is a nonunit
+and f + ag is a unit for every a. Hence 2 ∤ N(f + ag) for every candidate. If
+2 ∤ N(g), the prime clearly cannot divide the collective gcd. No prime divides
+every integer in (25), proving the claim. ⊓⊔
+A.2 Combining the local choices into one shear
+Assume first that g̸= 0 and put M = |N(g)|. Order Ahit = {a1,...,an} publicly
+and set
+di = gcd
+(
+M,|N(f +aig)|
+)
+. (27)
+By theorem 27,
+gcd(d1,...,dn) = 1. (28)
+We next separate prime supports without factoring M.
+Lemma 28 (Coprime-support split). Let U,d be positive integers with U > 1,
+let LU =⌈log2(U + 1)⌉, and define
+z = gcd(U,d), s = gcd
+(
+U,zLU ) , m =U/s.
+Then U = ms, gcd(m,s) = gcd(m,d) = 1, and a prime divides s exactly when
+it divides both U and d. The value s can be computed from zLU modU, without
+factoring either input.
+Proof. Fix pe∥U. If p ∤d, then p ∤z, hence p ∤s and pe|m. If p|d, then p|z and
+vp(zLU ) ≥ LU ≥ e, so pe | s and p ∤ m. Thus m and s contain complementary
+full prime-power factors of U, which proves every claim. Modular exponentiation
+gives the stated computation. ⊓⊔
+Starting with U0 =M, apply lemma 28 successively to (Ui−1,di) and write
+Ui−1 =miUi, gcd(mi,Ui) = gcd(mi,di) = 1. (29)
+If Ui−1 = 1, put mi = Ui = 1. A prime survives in Ui exactly when it survived
+in Ui−1 and divides di. Equation (28) therefore gives Un = 1. Consequently, the
+nontrivial mi are pairwise coprime and
+M =
+n∏
+i=1
+mi. (30)
+=====PAGE 20
+20 Anonymous authors
+For every i with mi > 1, let ti∈ [0,mi) satisfy
+ti
+M
+mi
+≡ 1 (mod mi),
+and define the usual CRT idempotent
+ei = M mi ti, 0≤ei <M. (31)
+Set
+h =
+∑
+i:mi>1
+eiai∈OL. (32)
+Then h≡ai (mod miOL) for every nontrivial mi.
+Lemma 29 (The combined shear is norm-coprime). The element h of
+(32) satisfies
+gcd
+(
+|N(f +hg)|,M
+)
+= 1.
+Proof. Let p|M. By (30), there is a unique i with p|mi. Since gcd(mi,di) = 1,
+we have p ∤N(f +aig). Moreover, h≡ai (mod pOL), so multiplication by f +hg
+and by f +aig have congruent determinant modulo p. Hence
+N(f +hg)≡N(f +aig)̸≡ 0 (mod p).
+No prime divisor of M divides N(f +hg). ⊓⊔
+Run
+(F′,G′)← TowerSolve(f +hg,g).
+This call is admissible by lemma 29. Define
+F =F′−hG′, G =G′. (33)
+Then

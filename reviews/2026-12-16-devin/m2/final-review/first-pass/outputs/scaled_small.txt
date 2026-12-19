@@ -1,0 +1,2 @@
+exact determinant, projection interval, proved embedding coefficient bound: 456 small cases
+all-zero pair excluded before recursion

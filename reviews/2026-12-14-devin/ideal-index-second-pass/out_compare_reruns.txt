@@ -1,0 +1,45 @@
+shifts_bound: IDENTICAL to shifts_bound.txt
+independent_count: IDENTICAL to independent_count.txt
+independent_count_vs_orig: IDENTICAL to independent_count.txt
+ideal_norm: IDENTICAL to ideal_norm.txt
+statistics_check: DIFFERENT from statistics_check.txt: 6 of 24 lines differ
+5c5
+< paired exact among passes 0.15206713670980038
+---
+> paired exact among passes 0.15206713670980165
+10,11c10,11
+< T pass proportions 908 40000 0.0227 post 95% CP (np.float64(0.021262590234406742), np.float64(0.02420726116341331))
+< T pre conservative 95% simultaneous-strata inversion per modulus 0.022551135282888553 0.023329132386527382
+---
+> T pass proportions 908 40000 0.0227 post 95% CP (np.float64(0.02126259023440674), np.float64(0.024207261163413308))
+> T pre conservative 95% simultaneous-strata inversion per modulus 0.022551135282888563 0.02332913238652719
+17c17
+< paired exact among passes 0.680760210724153
+---
+> paired exact among passes 0.6807602107241529
+22,23c22,23
+< T pass proportions 915 40000 0.022875 post 95% CP (np.float64(0.02143209286835768), np.float64(0.024387730010085106))
+< T pre conservative 95% simultaneous-strata inversion per modulus 0.022290869364612064 0.023062836868736097
+---
+> T pass proportions 915 40000 0.022875 post 95% CP (np.float64(0.021432092868357677), np.float64(0.02438773001008511))
+> T pre conservative 95% simultaneous-strata inversion per modulus 0.02229086936461207 0.023062836868736104
+corrected_model: JSON fields differing from fixed.json: ['/seconds']
+replay: IDENTICAL to replayed.txt after sorting lines and dropping the trailing elapsed seconds (16 lines)
+shear_test: lines differing from shear_test.txt:
+1c1
+< NumPy 2.2.6
+---
+> NumPy 2.3.5
+bezout: IDENTICAL to bezout.txt after dropping trailing seconds
+wall times:
+exit codes:
+shifts_bound exit 0
+independent_count exit 0
+independent_count_vs_orig exit 0
+ideal_norm exit 0
+statistics_check exit 0
+corrected_model exit 0
+replay exit 0
+shear_test exit 0
+bezout exit 0
+done
