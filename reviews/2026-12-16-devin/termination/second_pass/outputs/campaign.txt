@@ -1,0 +1,55 @@
+ADV {"N": 2, "beta": 1, "q": 1, "f": [0, 0], "g": [0, -1], "max_bits": 2, "bound_mine_bits": 4, "bound_B_bits": 20, "ratio_mine": 0.6667, "ratio_B": 0.1043}
+ADV {"N": 2, "beta": 1, "q": 16760833, "f": [0, 0], "g": [-1, 0], "max_bits": 24, "bound_mine_bits": 26, "bound_B_bits": 43, "ratio_mine": 0.9231, "ratio_B": 0.5636}
+ADV {"N": 2, "beta": 3, "q": 1, "f": [2, 0], "g": [0, -2], "max_bits": 7, "bound_mine_bits": 13, "bound_B_bits": 20, "ratio_mine": 0.5833, "ratio_B": 0.3652}
+ADV {"N": 2, "beta": 3, "q": 16760833, "f": [0, 1], "g": [0, 0], "max_bits": 24, "bound_mine_bits": 26, "bound_B_bits": 43, "ratio_mine": 0.9231, "ratio_B": 0.5636}
+ADV {"N": 2, "beta": 1024, "q": 1, "f": [-1024, 0], "g": [-1024, 0], "max_bits": 43, "bound_mine_bits": 67, "bound_B_bits": 109, "ratio_mine": 0.6515, "ratio_B": 0.396}
+ADV {"N": 2, "beta": 1024, "q": 16760833, "f": [-421, 0], "g": [657, 0], "max_bits": 62, "bound_mine_bits": 84, "bound_B_bits": 127, "ratio_mine": 0.7412, "ratio_B": 0.4914}
+ADV {"N": 4, "beta": 1, "q": 1, "f": [-1, 0, 0, 1], "g": [0, 1, -1, 0], "max_bits": 9, "bound_mine_bits": 23, "bound_B_bits": 33, "ratio_mine": 0.3985, "ratio_B": 0.2757}
+ADV {"N": 4, "beta": 1, "q": 16760833, "f": [0, 0, 0, 0], "g": [0, 1, 0, 0], "max_bits": 24, "bound_mine_bits": 27, "bound_B_bits": 57, "ratio_mine": 0.8889, "ratio_B": 0.4261}
+ADV {"N": 4, "beta": 3, "q": 1, "f": [-3, 0, 0, 0], "g": [-3, 0, 0, 0], "max_bits": 17, "bound_mine_bits": 30, "bound_B_bits": 45, "ratio_mine": 0.5742, "ratio_B": 0.3856}
+ADV {"N": 4, "beta": 3, "q": 16760833, "f": [0, 0, 0, 0], "g": [-1, 0, 0, 0], "max_bits": 24, "bound_mine_bits": 27, "bound_B_bits": 57, "ratio_mine": 0.8889, "ratio_B": 0.4261}
+ADV {"N": 4, "beta": 1024, "q": 1, "f": [-1024, 0, 0, 0], "g": [0, 0, 0, -1024], "max_bits": 85, "bound_mine_bits": 131, "bound_B_bits": 213, "ratio_mine": 0.6509, "ratio_B": 0.4003}
+ADV {"N": 4, "beta": 1024, "q": 16760833, "f": [-158, -48, 0, 569], "g": [0, 0, 1016, 0], "max_bits": 103, "bound_mine_bits": 151, "bound_B_bits": 237, "ratio_mine": 0.6829, "ratio_B": 0.4363}
+ADV {"N": 8, "beta": 1, "q": 1, "f": [0, 0, 1, -1, 0, 1, 1, 1], "g": [0, -1, 1, 0, 0, -1, 0, -1], "max_bits": 26, "bound_mine_bits": 71, "bound_B_bits": 112, "ratio_mine": 0.3682, "ratio_B": 0.2341}
+ADV {"N": 8, "beta": 1, "q": 16760833, "f": [-1, -1, 0, 1, -1, 0, 0, 0], "g": [-1, -1, -1, 1, -1, 0, 0, 0], "max_bits": 42, "bound_mine_bits": 93, "bound_B_bits": 136, "ratio_mine": 0.4551, "ratio_B": 0.311}
+ADV {"N": 8, "beta": 3, "q": 1, "f": [0, -3, -2, 0, 3, -2, 2, 0], "g": [0, 0, 3, 0, 0, 3, 3, 0], "max_bits": 47, "bound_mine_bits": 101, "bound_B_bits": 162, "ratio_mine": 0.4696, "ratio_B": 0.2909}
+ADV {"N": 8, "beta": 3, "q": 16760833, "f": [1, 0, 1, 0, 0, -2, -2, 2], "g": [0, -3, -3, 0, -3, 1, -1, -2], "max_bits": 62, "bound_mine_bits": 123, "bound_B_bits": 191, "ratio_mine": 0.5067, "ratio_B": 0.326}
+ADV {"N": 8, "beta": 1024, "q": 1, "f": [271, 0, 962, -249, 329, 26, -264, -755], "g": [0, 0, 0, -171, 0, -1024, 0, 1024], "max_bits": 176, "bound_mine_bits": 291, "bound_B_bits": 478, "ratio_mine": 0.6069, "ratio_B": 0.3687}
+ADV {"N": 8, "beta": 1024, "q": 16760833, "f": [231, 0, -1024, 1, -339, -191, 0, -1024], "g": [-973, -971, 55, 0, 0, 493, -459, 183], "max_bits": 192, "bound_mine_bits": 317, "bound_B_bits": 507, "ratio_mine": 0.6058, "ratio_B": 0.3789}
+BEZ {"N": 2, "k_bits": 0, "u_bits": 0, "max_bits": 18, "final_bits": 14, "bound_mine_bits": 30, "bound_B_bits": 43, "ok_mine": true, "ok_B": true, "failed_steps": [], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 2, "k_bits": 100, "u_bits": 100, "max_bits": 119, "final_bits": 14, "bound_mine_bits": 30, "bound_B_bits": 43, "ok_mine": false, "ok_B": false, "failed_steps": ["base 1-norm <= L", "lifted 1-norm <= L H", "|u|,|v| <= T (assumed)", "||A||_1 <= L W", "||b f||_1 <= H(LP+n)", "||b||_1 <= L P + n", "||num||_1 <= L P"], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 2, "k_bits": 997, "u_bits": 997, "max_bits": 1016, "final_bits": 14, "bound_mine_bits": 30, "bound_B_bits": 43, "ok_mine": false, "ok_B": false, "failed_steps": ["base 1-norm <= L", "lifted 1-norm <= L H", "|u|,|v| <= T (assumed)", "||A||_1 <= L W", "||b f||_1 <= H(LP+n)", "||b||_1 <= L P + n", "||num||_1 <= L P"], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 4, "k_bits": 0, "u_bits": 1, "max_bits": 19, "final_bits": 15, "bound_mine_bits": 45, "bound_B_bits": 66, "ok_mine": true, "ok_B": true, "failed_steps": [], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 4, "k_bits": 100, "u_bits": 101, "max_bits": 119, "final_bits": 15, "bound_mine_bits": 45, "bound_B_bits": 66, "ok_mine": false, "ok_B": false, "failed_steps": ["base 1-norm <= L", "lifted 1-norm <= L H", "|u|,|v| <= T (assumed)", "||A||_1 <= L W", "||b f||_1 <= H(LP+n)", "||b||_1 <= L P + n", "||num||_1 <= L P"], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 4, "k_bits": 997, "u_bits": 998, "max_bits": 1016, "final_bits": 15, "bound_mine_bits": 45, "bound_B_bits": 66, "ok_mine": false, "ok_B": false, "failed_steps": ["base 1-norm <= L", "lifted 1-norm <= L H", "|u|,|v| <= T (assumed)", "||A||_1 <= L W", "||b f||_1 <= H(LP+n)", "||b||_1 <= L P + n", "||num||_1 <= L P"], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 8, "k_bits": 0, "u_bits": 2, "max_bits": 26, "final_bits": 12, "bound_mine_bits": 86, "bound_B_bits": 125, "ok_mine": true, "ok_B": true, "failed_steps": [], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 8, "k_bits": 100, "u_bits": 104, "max_bits": 128, "final_bits": 12, "bound_mine_bits": 86, "bound_B_bits": 125, "ok_mine": false, "ok_B": false, "failed_steps": ["base 1-norm <= L", "lifted 1-norm <= L H", "|u|,|v| <= T (assumed)", "||A||_1 <= L W", "||b f||_1 <= H(LP+n)", "||b||_1 <= L P + n", "||num||_1 <= L P"], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+BEZ {"N": 8, "k_bits": 997, "u_bits": 1001, "max_bits": 1025, "final_bits": 12, "bound_mine_bits": 86, "bound_B_bits": 125, "ok_mine": false, "ok_B": false, "failed_steps": ["base 1-norm <= L", "lifted 1-norm <= L H", "|u|,|v| <= T (assumed)", "||A||_1 <= L W", "||b f||_1 <= H(LP+n)", "||b||_1 <= L P + n", "||num||_1 <= L P"], "lemma2_reduced_levels_ok": true, "final_equals_gmp_run": true}
+CORR {
+ "even d, odd q (proved unsolvable: q not in (1+X))": 4608,
+ "even d: declined, not unit": 6912,
+ "even q=2, f=g=1+X: solvable, step declines (N=2)": 1,
+ "even q=2, f=g=1+X: solvable, step declines (N=4)": 1,
+ "even q=2, f=g=1+X: solvable, step declines (N=8)": 1,
+ "odd d, non-unit: declined": 1128,
+ "odd d, unit: corrected; adding-convention agrees": 18840
+}
+WORST adversarial N=2 beta=1 {"n": 6, "ratio_mine": 0.9231, "ratio_B": 0.5636, "max_bits": 24, "argmax_mine": {"N": 2, "q": 16760833, "max_bits": 24, "bound_mine_bits": 26, "bound_B_bits": 43}}
+WORST adversarial N=2 beta=1024 {"n": 6, "ratio_mine": 0.7412, "ratio_B": 0.4914, "max_bits": 65, "argmax_mine": {"N": 2, "q": 16760833, "max_bits": 62, "bound_mine_bits": 84, "bound_B_bits": 127}}
+WORST adversarial N=2 beta=3 {"n": 6, "ratio_mine": 0.9231, "ratio_B": 0.5988, "max_bits": 29, "argmax_mine": {"N": 2, "q": 16760833, "max_bits": 24, "bound_mine_bits": 26, "bound_B_bits": 43}}
+WORST adversarial N=4 beta=1 {"n": 6, "ratio_mine": 0.8889, "ratio_B": 0.4263, "max_bits": 29, "argmax_mine": {"N": 4, "q": 16760833, "max_bits": 24, "bound_mine_bits": 27, "bound_B_bits": 57}}
+WORST adversarial N=4 beta=1024 {"n": 6, "ratio_mine": 0.6829, "ratio_B": 0.4373, "max_bits": 112, "argmax_mine": {"N": 4, "q": 16760833, "max_bits": 103, "bound_mine_bits": 151, "bound_B_bits": 237}}
+WORST adversarial N=4 beta=3 {"n": 6, "ratio_mine": 0.8889, "ratio_B": 0.4592, "max_bits": 43, "argmax_mine": {"N": 4, "q": 16760833, "max_bits": 24, "bound_mine_bits": 27, "bound_B_bits": 57}}
+WORST adversarial N=8 beta=1 {"n": 6, "ratio_mine": 0.4551, "ratio_B": 0.311, "max_bits": 46, "argmax_mine": {"N": 8, "q": 16760833, "max_bits": 42, "bound_mine_bits": 93, "bound_B_bits": 136}}
+WORST adversarial N=8 beta=1024 {"n": 6, "ratio_mine": 0.6069, "ratio_B": 0.3789, "max_bits": 198, "argmax_mine": {"N": 8, "q": 1, "max_bits": 176, "bound_mine_bits": 291, "bound_B_bits": 478}}
+WORST adversarial N=8 beta=3 {"n": 6, "ratio_mine": 0.5067, "ratio_B": 0.3326, "max_bits": 66, "argmax_mine": {"N": 8, "q": 16760833, "max_bits": 62, "bound_mine_bits": 123, "bound_B_bits": 191}}
+WORST exhaustive N=2 {"n": 7200, "ratio_mine": 0.8104, "ratio_B": 0.3652, "max_bits": 13, "argmax_mine": {"N": 2, "q": 17, "max_bits": 5, "bound_mine_bits": 7, "bound_B_bits": 23}}
+WORST exhaustive N=4 {"n": 19680, "ratio_mine": 0.6899, "ratio_B": 0.2757, "max_bits": 13, "argmax_mine": {"N": 4, "q": 17, "max_bits": 5, "bound_mine_bits": 8, "bound_B_bits": 37}}
+WORST random N=16 {"n": 96, "ratio_mine": 0.5687, "ratio_B": 0.3477, "max_bits": 377, "argmax_mine": {"N": 16, "q": 2, "max_bits": 377, "bound_mine_bits": 663, "bound_B_bits": 1085}}
+WORST random N=2 {"n": 96, "ratio_mine": 0.8071, "ratio_B": 0.6106, "max_bits": 60, "argmax_mine": {"N": 2, "q": 12289, "max_bits": 15, "bound_mine_bits": 19, "bound_B_bits": 33}}
+WORST random N=32 {"n": 96, "ratio_mine": 0.5539, "ratio_B": 0.3378, "max_bits": 782, "argmax_mine": {"N": 32, "q": 1, "max_bits": 771, "bound_mine_bits": 1392, "bound_B_bits": 2295}}
+WORST random N=4 {"n": 96, "ratio_mine": 0.6297, "ratio_B": 0.4794, "max_bits": 104, "argmax_mine": {"N": 4, "q": 16760833, "max_bits": 103, "bound_mine_bits": 164, "bound_B_bits": 258}}
+WORST random N=64 {"n": 24, "ratio_mine": 0.5387, "ratio_B": 0.3286, "max_bits": 1609, "argmax_mine": {"N": 64, "q": 3, "max_bits": 1604, "bound_mine_bits": 2978, "bound_B_bits": 4884}}
+WORST random N=8 {"n": 96, "ratio_mine": 0.5886, "ratio_B": 0.3624, "max_bits": 191, "argmax_mine": {"N": 8, "q": 17, "max_bits": 170, "bound_mine_bits": 289, "bound_B_bits": 472}}
+WORST structured {"n": 450, "ratio_mine": 0.9231, "ratio_B": 0.6106, "max_bits": 787, "argmax_mine": {"N": 2, "q": 16760833, "max_bits": 24, "bound_mine_bits": 26, "bound_B_bits": 43}}
+exit 0

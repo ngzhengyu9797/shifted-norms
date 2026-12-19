@@ -1,0 +1,26 @@
+{
+ "2": {
+  "sets": 44,
+  "pred_good": 27,
+  "pred_bad": 17,
+  "bad_with_coprime_witness": 17,
+  "good_tested_pairs": 17739,
+  "good_violations": 0
+ },
+ "4": {
+  "sets": 290,
+  "pred_good": 282,
+  "pred_bad": 8,
+  "bad_with_coprime_witness": 8,
+  "good_tested_pairs": 255492,
+  "good_violations": 0
+ },
+ "8": {
+  "sets": 70,
+  "pred_good": 14,
+  "pred_bad": 56,
+  "bad_with_coprime_witness": 56,
+  "good_tested_pairs": 5684,
+  "good_violations": 0
+ }
+}

@@ -1,0 +1,22 @@
+(a) N=2: |T|=2, all differences have 2-power norm: True
+(a) N=4: |T|=4, all differences have 2-power norm: True
+(a) N=8: |T|=8, all differences have 2-power norm: True
+(a) N=16: |T|=16, all differences have 2-power norm: True
+(a) N=32: |T|=32, all differences have 2-power norm: True
+(a) N=64: |T|=64, all differences have 2-power norm: True
+(b) N=4: T injective mod every P over odd p<200: True
+(b) N=8: T injective mod every P over odd p<200: True
+(b) N=16: T injective mod every P over odd p<200: True
+(c) N=2: 3000 random pairs (2/3 with common factors), G_T != index: 0
+(c) N=4: 3000 random pairs (2/3 with common factors), G_T != index: 0
+(c) N=8: 1500 random pairs (2/3 with common factors), G_T != index: 0
+(c) N=16: 300 random pairs (2/3 with common factors), G_T != index: 0
+(d) N=2: 520 adversarial pairs (bad points at images of T), G_T != index: 0
+(d) N=4: 520 adversarial pairs (bad points at images of T), G_T != index: 0
+(d) N=8: 520 adversarial pairs (bad points at images of T), G_T != index: 0
+(e) N=2 p=5 T without n(g): f=[-3, 1] g=[-4, -5] index=1 (PARI 1) G=5
+(e) N=2 p=5 T minus X^{N-2}, with n(g): f=[3, -4] g=[3, 4] index=1 (PARI 1) G=25
+(e) N=4 p=17 T without n(g): f=[-16, -14, -5, -1] g=[18, -17, -17, 17] index=1 (PARI 1) G=17
+(e) N=4 p=17 T minus X^{N-2}, with n(g): f=[8, 15, -17, 12] g=[-12, 32, 1, 8] index=1 (PARI 1) G=17
+(e) N=8 p=17 T without n(g): f=[7, 30, 31, -16, 10, 5, -5, 15] g=[1, 17, -17, 0, -17, -17, 0, 17] index=1 (PARI 1) G=17
+(e) N=8 p=17 T minus X^{N-2}, with n(g): f=[25, 30, 3, 9, 19, 8, 23, 6] g=[20, 5, 21, 27, -9, 3, 16, 23] index=1 (PARI 1) G=17

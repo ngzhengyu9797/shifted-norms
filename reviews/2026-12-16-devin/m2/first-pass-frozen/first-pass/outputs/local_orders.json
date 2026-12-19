@@ -1,0 +1,6171 @@
+[
+  {
+    "population": "norm_pass",
+    "seed": 2026121668,
+    "position": 3,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "39e0eeee071191655fe4a7c91a241fccff515f41ab9a24b930ff281d94a5fb5d",
+    "energy": 22652890,
+    "nf_bits": 23133,
+    "ng_bits": 23187,
+    "norm_f_sha256": "0861ea0817ec6586ae7b9f1b2022515895e1c56f858786c06decf3a0559af3e8",
+    "norm_g_sha256": "08ab20a7feeaab845eeeb7db2ec6b5cf55a586f74d348985acd3a03ed2833855",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8658,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8658,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 57766958,
+                "value": 88910915
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 9972,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9972,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 131010712,
+                "value": 91036912
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121693,
+    "position": 38,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "9745260077f84718eeb2abfb6902486fa3d11afbd66978b050042e2ca841807a",
+    "energy": 21903464,
+    "nf_bits": 23071,
+    "ng_bits": 23155,
+    "norm_f_sha256": "562cdd8535d070660a3b54c2658ec9866f469192477e246bb304a89dcb191700",
+    "norm_g_sha256": "55d5341a555a2350b2dc8f8c10ae5343fdfd03a03db08eeefd3051100b281576",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 9188,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9188,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 147292853,
+                "value": 87399368
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2150,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2150,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 143611404,
+                "value": 42175848
+              }
+            ]
+          },
+          {
+            "root_mod_p": 11476,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11476,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 98286609,
+                "value": 67515766
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121760,
+    "position": 25,
+    "q": 16760833,
+    "D": 114689,
+    "input_sha256": "bd226e158f8f208985995688a2f4281f80e5cdf6822741dc734b4ba55dc1e273",
+    "energy": 22917845,
+    "nf_bits": 23288,
+    "ng_bits": 23129,
+    "norm_f_sha256": "b21c4d996b94efb16afe9b2f75d6f7a3743a7cdb3231e584b6cc3d79ccf57f14",
+    "norm_g_sha256": "1520c7cfc3c815edbfff1cb9743f7b920d418eb259c79f7ed8aa421a50ec0190",
+    "local": [
+      {
+        "p": 114689,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 37240,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 114689,
+                "root": 37240,
+                "value": 0
+              },
+              {
+                "modulus": 13153566721,
+                "root": 6703379912,
+                "value": 9125689041
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 107512,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 114689,
+                "root": 107512,
+                "value": 0
+              },
+              {
+                "modulus": 13153566721,
+                "root": 8557168491,
+                "value": 8773708500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121762,
+    "position": 8,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "9bf7b337e84be0c2fc91fb1e5b893bf10d1eadc1d61eb5c946193c85ede1565e",
+    "energy": 22834590,
+    "nf_bits": 23192,
+    "ng_bits": 23126,
+    "norm_f_sha256": "2c6790b494395a252a59b79bbc6db0236037eab5b9c807e6d42fc71f45668034",
+    "norm_g_sha256": "1e09d3bc251fe44a7ef02ff93aa39929c040988bd9fd867f47cbbb274da70e73",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9328,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9328,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 109209382,
+                "value": 66016508
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5174,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5174,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 136019826,
+                "value": 23484279
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121768,
+    "position": 36,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "72c1052a466f2bbfd6e561df37b5bb2a9cbb4c40bdbaed020a057ecd03f8b006",
+    "energy": 22602819,
+    "nf_bits": 23206,
+    "ng_bits": 23170,
+    "norm_f_sha256": "048a3491bb33764998e2f08174942edb46bd168e02f9943a9abee5b97b4f7080",
+    "norm_g_sha256": "dd5048e366b0c531646f6742232a8e641c8ea2d437424c63dfc7592b1fdaab0c",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9403,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9403,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 50308280,
+                "value": 121759412
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 9303,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9303,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 135053124,
+                "value": 141384945
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121791,
+    "position": 56,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "55689132bc7c310146a3f27d834ce75871bc73c71a4d935eebddc76aaf1b8fe5",
+    "energy": 22280993,
+    "nf_bits": 23169,
+    "ng_bits": 23168,
+    "norm_f_sha256": "e9ad4c5e19f0c297a5611711938713aee4cea2c2025b8c1fa1c651cb534b0ff6",
+    "norm_g_sha256": "891f911490878e30ae40e6a03ef0a36167cc47aa5d490d70acdbd6efbfb7d6a4",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9972,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9972,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 131010712,
+                "value": 76683360
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 1893,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1893,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 1279949,
+                "value": 39251066
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121822,
+    "position": 29,
+    "q": 16760833,
+    "D": 151019521,
+    "input_sha256": "1c77030fbcd37689eba7387c74ec9f8f771972131b65b1a1129b2daee48879b7",
+    "energy": 22716449,
+    "nf_bits": 23152,
+    "ng_bits": 23206,
+    "norm_f_sha256": "1da002856de9aee3c0176e35abd4801e97b999125c98b2d072bedec448cec32b",
+    "norm_g_sha256": "2b88df3007eaa8cde2f8c3b6f1166da7dc381835c7bc1bc8198cf32e71cf1e18",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 2,
+        "v_norm_f": 2,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 1437,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1437,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 14858838,
+                "value": 23336811
+              }
+            ]
+          },
+          {
+            "root_mod_p": 6851,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6851,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 94300348,
+                "value": 83454599
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 7808,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7808,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 67105748,
+                "value": 933964
+              }
+            ]
+          },
+          {
+            "root_mod_p": 1495,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1495,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 31707115,
+                "value": 45788814
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121826,
+    "position": 38,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "f68ff20b1cc9fe98a0ff01f5d99172ee02219ec23ee5c1e18ac68039dbaf35a8",
+    "energy": 22788147,
+    "nf_bits": 23217,
+    "ng_bits": 23195,
+    "norm_f_sha256": "202e75eb070f2d8c99a32ac49211f381a28320c5fe6827b4c1c86e046ffc704e",
+    "norm_g_sha256": "f1785ec94f794223329d899f87c0ca3702f97bb3f6bc13cc1b827967c904c01b",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 2,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 3396,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3396,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 53767771,
+                "value": 11379614
+              }
+            ]
+          },
+          {
+            "root_mod_p": 10852,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10852,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 136160683,
+                "value": 74176404
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 12160,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 12160,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 134072861,
+                "value": 76339268
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121858,
+    "position": 2,
+    "q": 16760833,
+    "D": 147457,
+    "input_sha256": "18ceb3d2ba78589c8b9d88c4e24735c5690f02dca89f98cc49034e1632c8be22",
+    "energy": 22362187,
+    "nf_bits": 23200,
+    "ng_bits": 23187,
+    "norm_f_sha256": "f2d8fa82ccb4b315b64c15cc614bc565704abc05e8cace5022d5a7e36ea6eb8b",
+    "norm_g_sha256": "f22a990c98c7ab5fbc9f7ef017253fbefc0d8c5c55266c2bbb375f7888f91e70",
+    "local": [
+      {
+        "p": 147457,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 15524,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 147457,
+                "root": 15524,
+                "value": 0
+              },
+              {
+                "modulus": 21743566849,
+                "root": 888149035,
+                "value": 821482947
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 49923,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 147457,
+                "root": 49923,
+                "value": 0
+              },
+              {
+                "modulus": 21743566849,
+                "root": 15830738529,
+                "value": 21419751277
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121889,
+    "position": 56,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "4d868e0bdaec30775bed134f6e563d017c8fd8a4c70cff00491b3cdf46c6669b",
+    "energy": 22567481,
+    "nf_bits": 23175,
+    "ng_bits": 23099,
+    "norm_f_sha256": "5340c51f7265fcab58d71c60ae7817588828f6b532a0c1c1682d908ea2b99424",
+    "norm_g_sha256": "54a903cfd30e8551bff794d33e9acbd84802ff21d33802d8521fa46e393a0ee5",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 598,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 598,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 12178997,
+                "value": 3625255
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 1036,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1036,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 145945200,
+                "value": 17905073
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121894,
+    "position": 12,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "3f8ce94debc5f75dda4cfdf7e58f9379a3cb19309012e4b3df528220e9030bf5",
+    "energy": 22928141,
+    "nf_bits": 23157,
+    "ng_bits": 23212,
+    "norm_f_sha256": "b9364c049ed2f2b8d24ccf39a0251b1ea197865e6820db8be8c112ac2c4d5a81",
+    "norm_g_sha256": "53f93c20baa99f8ff36f26e2f7a4802891fde428e39430a2710b88fe238d62a0",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7184,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7184,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 14704828,
+                "value": 6132211
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5821,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5821,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 50329276,
+                "value": 97746706
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "norm_pass",
+    "seed": 2026121896,
+    "position": 47,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "9909d62ff55873b855e4c8b49ca80a13b21e6cc0dbfc3d8ed122e5559fecb77c",
+    "energy": 22453564,
+    "nf_bits": 23155,
+    "ng_bits": 23157,
+    "norm_f_sha256": "c091beecdc5a8f3cdb34f5d4b0abb5a2cf7f02729811b2d856ab56565f29128a",
+    "norm_g_sha256": "40bb2fe9182b403ddd9f32d6ada27833269bb63f0175da48478b47df0710758a",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8916,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8916,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 37564100,
+                "value": 63976534
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2154,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2154,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 98621379,
+                "value": 46563021
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 490,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "a69e8849ed7060617af7d0fbcaab9707d65096a976b71b7c6ba556525519db4a",
+    "energy": 22767525,
+    "nf_bits": 23155,
+    "ng_bits": 23195,
+    "norm_f_sha256": "246cd48140f2e85564a426ae2bcb703bf0d65bcf50d70b183591e42317cde579",
+    "norm_g_sha256": "152dc20f45171e888e9cea22f56a4a1012d9a5403367cffb5f1819c073491e07",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 4295,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4295,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 44269273,
+                "value": 108266090
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 10081,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10081,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 12385104,
+                "value": 133679742
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 2242,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "325d9cf899c62d932a7cbd3c91e70bf66254fdbf76560561df23b6fbaadf30a0",
+    "energy": 22531433,
+    "nf_bits": 23163,
+    "ng_bits": 23227,
+    "norm_f_sha256": "39df48422c3b571e26dbf23352aa4dac989857a5f504b56e74c7d5085e3b7648",
+    "norm_g_sha256": "83c4b1ec786e6e062c5859097efc3254bad665b98f5e772e136b2d8cafd2bd14",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 11920,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11920,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 31975609,
+                "value": 6771239
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6569,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6569,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 146343981,
+                "value": 12166110
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 4164,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "748c0e88d29a1f9239056e54ebffa1481e32c113d4a0b13a268b666878d90e28",
+    "energy": 22928170,
+    "nf_bits": 23219,
+    "ng_bits": 23192,
+    "norm_f_sha256": "c187a052bab27f86c0d63f234389730c6a781c38427f16930f37643c847a2ab8",
+    "norm_g_sha256": "f2df46bd35d8de1b1df190a650ed1ee223a787f3097acc86ed63d15c4f3857c7",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8613,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8613,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 78977727,
+                "value": 124733350
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2408,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2408,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 105294560,
+                "value": 66397467
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 8594,
+    "q": 16760833,
+    "D": 249857,
+    "input_sha256": "5b191b8a07175c373269a02107314462dfcc67c4985619c3a6cf508c8c3479d4",
+    "energy": 22735404,
+    "nf_bits": 23178,
+    "ng_bits": 23089,
+    "norm_f_sha256": "0fe23870401f1f16a56c8e15424dfbc2577170205b7bb4a7af74f4ba0dc2a754",
+    "norm_g_sha256": "4eb0bcc1861c80600a5e359006a87ac1de3829985fc6819e20a9e07562c8516e",
+    "local": [
+      {
+        "p": 249857,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 49590,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 249857,
+                "root": 49590,
+                "value": 0
+              },
+              {
+                "modulus": 62428520449,
+                "root": 14734616594,
+                "value": 31358802499
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 185421,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 249857,
+                "root": 185421,
+                "value": 0
+              },
+              {
+                "modulus": 62428520449,
+                "root": 58077446215,
+                "value": 55414035031
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 12401,
+    "q": 16760833,
+    "D": 147457,
+    "input_sha256": "60c06eb422a9859b5ca64aefdb7ce5a08eba86ff0d136b29d0374ce64c5d075a",
+    "energy": 22847437,
+    "nf_bits": 23205,
+    "ng_bits": 23156,
+    "norm_f_sha256": "717bde15538329306888977837568aebcd0ba412d3712426db6715f411626664",
+    "norm_g_sha256": "2215edbba9a40675aaf1d8681ffab683a66dfdcf0b74e6b71681dc4694795705",
+    "local": [
+      {
+        "p": 147457,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 118482,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 147457,
+                "root": 118482,
+                "value": 0
+              },
+              {
+                "modulus": 21743566849,
+                "root": 17802749549,
+                "value": 11503268027
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 29780,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 147457,
+                "root": 29780,
+                "value": 0
+              },
+              {
+                "modulus": 21743566849,
+                "root": 9207097403,
+                "value": 16392647233
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 12456,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "b8b64c69f432c82f29666d4c982cb8367a9a098c0485e38d689e673c41febf80",
+    "energy": 22435812,
+    "nf_bits": 23223,
+    "ng_bits": 23103,
+    "norm_f_sha256": "3b642044a5ba41aa8b34ad62969df081ea4aad15721a43a107f9ee717f590005",
+    "norm_g_sha256": "105876ee2b1f7365b189a98aecbd7c1d8a74f5b07f29812247d8da6f4e78abd1",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 1357,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1357,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 118332138,
+                "value": 138521608
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3394,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3394,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 119931745,
+                "value": 102428815
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 13138,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "7fda4060d756e316b3ebb01f34cb729dd5077c25dd7487c282679de44e6374f6",
+    "energy": 22394248,
+    "nf_bits": 23263,
+    "ng_bits": 23054,
+    "norm_f_sha256": "230a683317a27e5adb642c1ec34afb7314479b4e93d8db5c6b5e3e649760120f",
+    "norm_g_sha256": "1b8247a351afaf98b382b2fbd790f86bdefeff3ddf9e63c8c62251c2bcbfce9e",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10543,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10543,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 90727941,
+                "value": 81869318
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6269,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6269,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 97875865,
+                "value": 13493322
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 13986,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "b2764da5df76a27e6b5c6f37fa50db02576b5ece28618f240cf377b713ff2bd6",
+    "energy": 22632422,
+    "nf_bits": 23210,
+    "ng_bits": 23162,
+    "norm_f_sha256": "21e5f7527f068dd6025765d2f3ab5d81e4f1cc1055da48f89b0a3a9197255e92",
+    "norm_g_sha256": "9948a9c73cd3c4da57f58178740dbf4a10e91c84b4bac1f406f0a2ac566bfa85",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8127,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8127,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 5833113,
+                "value": 53125347
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 4494,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4494,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 39992900,
+                "value": 20399740
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 15221,
+    "q": 16760833,
+    "D": 471041,
+    "input_sha256": "dd55895ca2e611863cc5219fc8f3ae41cc05a986a4acbca863859a91a0ad9c9a",
+    "energy": 22787357,
+    "nf_bits": 23196,
+    "ng_bits": 23208,
+    "norm_f_sha256": "224fc6b01017a00dd6c959835ce63d29609543be2201a891a648e3f26c001bf2",
+    "norm_g_sha256": "c2ac1e351111f83a1b17b83904608bbb74081f9ad5ee5d69febcb15926a798f3",
+    "local": [
+      {
+        "p": 471041,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 432811,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 471041,
+                "root": 432811,
+                "value": 0
+              },
+              {
+                "modulus": 221879623681,
+                "root": 67323025654,
+                "value": 4676966089
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 200213,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 471041,
+                "root": 200213,
+                "value": 0
+              },
+              {
+                "modulus": 221879623681,
+                "root": 217027630553,
+                "value": 118994848461
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 15814,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "c3b00569ef8a3812b48df1919c7658fc232e2b81a578f07cd6f6cc295c7819be",
+    "energy": 22799724,
+    "nf_bits": 23231,
+    "ng_bits": 23147,
+    "norm_f_sha256": "e9b511eb37566f92d5660ce232e05a662fe75681a648000420284581b7a7ab6c",
+    "norm_g_sha256": "a72fed9f3f5110c919c0943d86e145bcccc1ab8b21addc8345e04b3810a2f70a",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10244,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10244,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 29970826,
+                "value": 91626784
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11543,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11543,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 65880583,
+                "value": 30341541
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 17161,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "2e047c8f26fce496fbeaa0d3c1b9dd985493b7564190d66fdfe6f9daa5a569cb",
+    "energy": 22728930,
+    "nf_bits": 23216,
+    "ng_bits": 23162,
+    "norm_f_sha256": "c687bd97d2d56f63a6f4698460c993faae3c14b9a7d23b169da5d3e30a5b7865",
+    "norm_g_sha256": "1e42b26464a846b429e1e4a45a001325934c398c86feabaeed01abf0ce351b3a",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6312,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6312,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 65826196,
+                "value": 11981775
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 4849,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4849,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 16140306,
+                "value": 39558291
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 18346,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "707104ea852081cd160860051b4cc5badd302b3b682b3a6e7513ba085b68686d",
+    "energy": 22686719,
+    "nf_bits": 23102,
+    "ng_bits": 23215,
+    "norm_f_sha256": "8218f90bc0b629a14ab8df6151221cbca1444498c3f6bd8ed6b134b8d58d2fef",
+    "norm_g_sha256": "ca37bb5958a0efdb7c0fe2a126fd68824d2857d926938f82feffcd456e2abd3d",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 1816,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1816,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 94147845,
+                "value": 123123491
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 7120,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7120,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 35780399,
+                "value": 97709839
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 18529,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "aab979fe0ca1ec5a3804da5f6b8ceed73e6e3b1a8b7ce053c734cf6505fc9ea6",
+    "energy": 22921289,
+    "nf_bits": 23276,
+    "ng_bits": 23126,
+    "norm_f_sha256": "b5d85e09ceb830764bd1f192d859c813b9b2cec032c3c6172fc0ffc3fa88ee0b",
+    "norm_g_sha256": "ebce79356251ab152ec5b038a630624fd90c8532825e3fa28ca94d432e21b4a9",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 2,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7137,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7137,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 10280741,
+                "value": 87288767
+              }
+            ]
+          },
+          {
+            "root_mod_p": 8864,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8864,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 72513964,
+                "value": 101494851
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 197,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 197,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 107848461,
+                "value": 41426219
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 22215,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "4f4bea7b8d70af0b8128dec6445ee697e34ff233cecac64867760595befcdec7",
+    "energy": 22813433,
+    "nf_bits": 23197,
+    "ng_bits": 23122,
+    "norm_f_sha256": "5e7ecb76fc8199d3637c5bb02f09638e0afb72da6cfb2cc6e233684912451a7f",
+    "norm_g_sha256": "f3c47c48b937e8a748eb1bceececf4f6da27542be22b4908764c3de3a2a501dd",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6064,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6064,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 119823814,
+                "value": 100032460
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11233,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11233,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 10149658,
+                "value": 46268085
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 22252,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "acb8f84b8a57f32169995fb5ae011957639c60b8368bdd88dae2edd9439f1418",
+    "energy": 22733625,
+    "nf_bits": 23161,
+    "ng_bits": 23180,
+    "norm_f_sha256": "8f1ddfae1dc7cf35b799825d742b658b15838ec47005b21fbc1c8827c47e0d19",
+    "norm_g_sha256": "16c9f6fc4886e951eb973afc1c597649662b0ed19bd900a81c2605313bb45ea9",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 2011,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2011,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 122228405,
+                "value": 70317658
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3429,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3429,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 136091815,
+                "value": 98090798
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 22513,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "c0ec490c3897da7e98efe958f30d33656508759c74500bc9b8d20135f67f815e",
+    "energy": 22296273,
+    "nf_bits": 23098,
+    "ng_bits": 23225,
+    "norm_f_sha256": "99684bb75d01b26b7126c8a7f9f51ac5ab0bd7e899038f1366942e58155a7cb0",
+    "norm_g_sha256": "5cdbe90a78cc445548a98ff3cba6a1d68a841d8de258c673ba5262b673eca4a5",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 1774,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1774,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 77238139,
+                "value": 122226394
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3628,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3628,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 11936247,
+                "value": 76265534
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 24007,
+    "q": 16760833,
+    "D": 61441,
+    "input_sha256": "403dad1b2979c4028b39cdced82daa9e17c3a728e1091d1098a0720fec1c0405",
+    "energy": 22857784,
+    "nf_bits": 23127,
+    "ng_bits": 23230,
+    "norm_f_sha256": "cfd2ddc25a0c0c4b2445bbcfaf0606dd19b7566a41b21b76ca38e3fc860c122e",
+    "norm_g_sha256": "e7683b836e5f1b26a04f6093313d43effc2066ad97fbf95e93b407c0afc8f615",
+    "local": [
+      {
+        "p": 61441,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 18278,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 61441,
+                "root": 18278,
+                "value": 0
+              },
+              {
+                "modulus": 3774996481,
+                "root": 1974732018,
+                "value": 2403817684
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 31215,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 61441,
+                "root": 31215,
+                "value": 0
+              },
+              {
+                "modulus": 3774996481,
+                "root": 3693434048,
+                "value": 1625728860
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 27828,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "ee9c52410b8f8b4492305fac13c884ce08655a588294287a0bc69f5f63999a72",
+    "energy": 22513879,
+    "nf_bits": 23113,
+    "ng_bits": 23153,
+    "norm_f_sha256": "d05e40d76711c202e343f860797a32699e8af54ea94635c66f577354286dd8e1",
+    "norm_g_sha256": "bd2f44992eb8b5662a783ccdeac5644e59e7dd0e97b02ae9ade6a87cc687cfc0",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9241,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9241,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 69995096,
+                "value": 117876088
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5035,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5035,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 47366841,
+                "value": 138693654
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 28896,
+    "q": 16760833,
+    "D": 40961,
+    "input_sha256": "020aeb8b76ec8b373a2caa99384e11c57ce05ba1a851fa4f3cd899a8b8df71d3",
+    "energy": 22622004,
+    "nf_bits": 23162,
+    "ng_bits": 23197,
+    "norm_f_sha256": "c25da9f4881d9eefc7809376c23fd30491fad057d7a9b2996b2f33b14f542803",
+    "norm_g_sha256": "335701386e3387771771331593aba8692fff1b12e806e0e5384952765fe14398",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 39507,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 39507,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 858254379,
+                "value": 2990153
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 36968,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 36968,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 964504674,
+                "value": 308804979
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 29847,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "60e7c4caa3b9f192abd1eb23a00071fd400f7224e4ec95932be724bd6e0b28dc",
+    "energy": 22896473,
+    "nf_bits": 23152,
+    "ng_bits": 23162,
+    "norm_f_sha256": "b65b670a46dbcf5005c188cb60ef046277844a40b9a16562a22f8e6f9d1571bd",
+    "norm_g_sha256": "092652e51e0b4e6af5552bdb2912ef1763ce5a37b390cb6a9a88f69ad581dd08",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 2258,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2258,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 1784163,
+                "value": 136125253
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6475,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6475,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 52812308,
+                "value": 59589361
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 32838,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "0b3d1636a523c4bc8aab22affa0f6b0eb4c9121e8443781fb78f1d0c8ebf68b9",
+    "energy": 22351001,
+    "nf_bits": 23156,
+    "ng_bits": 23115,
+    "norm_f_sha256": "a5829276f1da8255fe3c39fb3f72626c35b7612aa2eb0b2f54ed349ca5670890",
+    "norm_g_sha256": "acba9770eced5c815d9c6e9ddeef63d996593c34cb55fd3d09ed11821f8dc6b6",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9121,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9121,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 135876305,
+                "value": 6132211
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6278,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6278,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 22224790,
+                "value": 77961416
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 37947,
+    "q": 16760833,
+    "D": 40961,
+    "input_sha256": "6c4568ec11c322516429100d93e961cd09e4c963b7717467313345039b2257a9",
+    "energy": 22748429,
+    "nf_bits": 23197,
+    "ng_bits": 23198,
+    "norm_f_sha256": "8c4726a6e609b8738097ff0034b80bef70357a5aecc30af9a523a32c6b00d7ad",
+    "norm_g_sha256": "4be27769af2589d966a73c2b8518af7a26e5adbe14d2659bb806aea5a21bfbbd",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 485,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 485,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1640652379,
+                "value": 1643396281
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 24826,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 24826,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 328982617,
+                "value": 722511079
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 38054,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "1c86f64342bacccfdcf9751de63448e222a80c8dab48816167c2f32259fd30d7",
+    "energy": 22185083,
+    "nf_bits": 23189,
+    "ng_bits": 23097,
+    "norm_f_sha256": "9c24a276d5cc3cc0be7d67d1f7faf9365da42b8b9dbe817ef89acdd3a3324764",
+    "norm_g_sha256": "78b4238c03ac7062ebd6cd4d9ede6f8e68a40cf4b26581cfa09f20e8eb03a131",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 2460,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2460,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 88151457,
+                "value": 10101558
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 1117,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1117,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 22158184,
+                "value": 49352624
+              }
+            ]
+          },
+          {
+            "root_mod_p": 10667,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10667,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 80958310,
+                "value": 125728759
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 38552,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "5177747213bc2a6551ffdc4bcf1dfaa0ddbf23dab3a9531aa9824959e3589e5a",
+    "energy": 22864901,
+    "nf_bits": 23194,
+    "ng_bits": 23124,
+    "norm_f_sha256": "fc0068057e5387b09bc67754ff17b55a2cf0d5e05946314342cc8e92ad0685d7",
+    "norm_g_sha256": "f9b822558d9c7065d2c5bf342a6ab3d190a8ea3dba53bde98bf5dd49ee16afda",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 2,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8827,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8827,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 127900450,
+                "value": 82704970
+              }
+            ]
+          },
+          {
+            "root_mod_p": 3002,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3002,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 130377003,
+                "value": 25610276
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3653,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3653,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 35211638,
+                "value": 123381560
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 39104,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "69082f7e8058c0da852a1d5baa6148bf7cac3b3caaf1bf5164ee2be34354194d",
+    "energy": 22556403,
+    "nf_bits": 23074,
+    "ng_bits": 23184,
+    "norm_f_sha256": "8462f88914816d76b0b8fa5a57eeee533fd80341bdc334d56387d8b3fb4602c6",
+    "norm_g_sha256": "88937118ff3303ad1b6bda1396966183257cbec3c965e884c509ad994fdc14d9",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7391,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7391,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 134264716,
+                "value": 44793405
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 9459,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9459,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 6006491,
+                "value": 77027452
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 39985,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "4fde17a30aa708eb86a410c470baed489df432ffbe7a11d6e675683006b578fa",
+    "energy": 22177651,
+    "nf_bits": 23124,
+    "ng_bits": 23122,
+    "norm_f_sha256": "9b040b80e9551834e178204e2f9a5444fe708666d9a5f824137365cbfff289ba",
+    "norm_g_sha256": "30c83a5555f1fb460e3af79d6b40335d14265c70e26f2ad5e6976481dcb1df8a",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9403,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9403,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 50308280,
+                "value": 148574010
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 201,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 201,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 108241713,
+                "value": 40738035
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 40546,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "7296236fdf84b054d5a8455ed32c7270a7ee1dac9e44048644f1c28079b99a64",
+    "energy": 22899402,
+    "nf_bits": 23218,
+    "ng_bits": 23207,
+    "norm_f_sha256": "323ed1d6143bf97269fcf2a856fcf19959c5720966244a9218c2acc10c89b8a2",
+    "norm_g_sha256": "c8bddb699678d135c175ab9eee42a338b365df450cff8c59ee9afbde5495e91f",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 889,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 889,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 15349850,
+                "value": 53752086
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5058,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5058,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 8730248,
+                "value": 143756722
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 41790,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "b36ec31eb699687e328f2096fc6a8612ba37ee99e5d8ce1f2f7e25ffab6d6bbf",
+    "energy": 22720518,
+    "nf_bits": 23135,
+    "ng_bits": 23206,
+    "norm_f_sha256": "373f470b3fed1c9ffd478b77942aed1c4b9a4ab61989ad2e316f39ad1fecc899",
+    "norm_g_sha256": "b3b7fc223d3b3f3234b7294c5240568b92fd489dd570436b7d44fa418e2866bb",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 10747,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10747,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 92583784,
+                "value": 5566917
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2779,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2779,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 11406971,
+                "value": 96616118
+              }
+            ]
+          },
+          {
+            "root_mod_p": 276,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 276,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 96702417,
+                "value": 9032415
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 43231,
+    "q": 16760833,
+    "D": 40961,
+    "input_sha256": "b421d9d99ed6d6fbe972d11518c840add433ca1a95d2da66d5aa425fb57aa627",
+    "energy": 22721207,
+    "nf_bits": 23171,
+    "ng_bits": 23178,
+    "norm_f_sha256": "34cd2b17055d550359f413a30a8b01027ccb5bd6cdffa243afa7a1c14e0d84af",
+    "norm_g_sha256": "841bc6d860a510ac953cd03cb2b901f9849102543c21e658fa2f41551f9902e9",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 12298,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 12298,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 822304373,
+                "value": 1547752346
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 21827,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 21827,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 437198580,
+                "value": 1598830713
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 44456,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "25914f763e4cb89557ab1eee89ac96c6a2e90fb04f1bd7b6ce8ce3a79fa5299f",
+    "energy": 22574042,
+    "nf_bits": 23079,
+    "ng_bits": 23250,
+    "norm_f_sha256": "997f3eace465fa88d28f49c7e159a46aa0d6ff02ec4662d76c0284aec78e2dd2",
+    "norm_g_sha256": "e506421b5695af0f461d9b78686e25a2067081a8617f98021a8b7479508dc630",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 3858,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3858,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 141806629,
+                "value": 20350584
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 8083,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8083,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 138283911,
+                "value": 92806528
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 44686,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "5ea5b97b5e8898d4671fa80099bb778c09f4bd84ee702ada2026e941cba70a78",
+    "energy": 22761607,
+    "nf_bits": 23160,
+    "ng_bits": 23225,
+    "norm_f_sha256": "870fdbdf4df8e545009705d302a4bcf46b0824f4d6fb2ea713b8a46b5857697e",
+    "norm_g_sha256": "d13689a5b079f22f169f98a2db9d93211b74d6a5fda44e653775d813e8400bb6",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8299,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8299,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 77355265,
+                "value": 71608003
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 8825,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8825,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 133565677,
+                "value": 74471340
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 44779,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "cab28666438a5055eb5209738cdd6d8b0c6a18b735fcf807340068c06b2aa593",
+    "energy": 22806732,
+    "nf_bits": 23203,
+    "ng_bits": 23107,
+    "norm_f_sha256": "3b2be14586aa27cef4d21e5acbdef657c31efc043cc8bddbf114e86a7dbc8608",
+    "norm_g_sha256": "d5839b3ade139b23e15187413720af8c6705e0a3f2c452e4fedd46ceb52a3487",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9003,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9003,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 78167043,
+                "value": 119399924
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5621,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5621,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 97395946,
+                "value": 70588016
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 44842,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "7153ad020b83f23489cf43cd01ee02d62a8808168000fcf1d8f014705d8accfb",
+    "energy": 22819946,
+    "nf_bits": 23201,
+    "ng_bits": 23187,
+    "norm_f_sha256": "433a540fe5c3dc2b84101abc436116b8a29e6e332936b7d9cd7cbc71d72b4b3d",
+    "norm_g_sha256": "2efbbe16c3c877470eedbe1d35c1a3c9986eb22415bd58fa8005f0c5e8e9ec05",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6618,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6618,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 55688077,
+                "value": 70231635
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2421,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2421,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 5139223,
+                "value": 62415831
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 45566,
+    "q": 16760833,
+    "D": 331777,
+    "input_sha256": "6c70b7b5a2d642ff11e766f63c4a726f555ced28ea1e539bc5bc7372a6b1ff36",
+    "energy": 22732043,
+    "nf_bits": 23184,
+    "ng_bits": 23136,
+    "norm_f_sha256": "a1e7a592858e40a9b6fa8276f356fde5b76513aebe867dff0179c322fcfc766f",
+    "norm_g_sha256": "599f523d62417e91cc209d091648a5867097394eb82f4f16fbe0d24e97da9f99",
+    "local": [
+      {
+        "p": 331777,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 94980,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 331777,
+                "root": 94980,
+                "value": 0
+              },
+              {
+                "modulus": 110075977729,
+                "root": 75684400666,
+                "value": 18466707820
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 276060,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 331777,
+                "root": 276060,
+                "value": 0
+              },
+              {
+                "modulus": 110075977729,
+                "root": 65376270356,
+                "value": 1372229672
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 45990,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "4efdaa509a525f529fc68197e9d9a8388b1fffed4f3eb4fdba4609653a5ed446",
+    "energy": 22783651,
+    "nf_bits": 23239,
+    "ng_bits": 23144,
+    "norm_f_sha256": "589d5f1c1bb3282478558bd0b35a762c9b915645cade5ee5650dc53a84c7bd6b",
+    "norm_g_sha256": "e02baca85c748b136e8bbfe6bcaaaf2654ba797faadd7f5ff59dc4da18f6126e",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7134,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7134,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 21451439,
+                "value": 58028658
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 547,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 547,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 13948562,
+                "value": 126306342
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 46256,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "ef1f6bbab838318b7bc63a7d819819903c6296cbcdafa6a776a9c5d010b1a80e",
+    "energy": 22818545,
+    "nf_bits": 23152,
+    "ng_bits": 23216,
+    "norm_f_sha256": "b52a488f3ca27328410ef638ca94a4c056e6a4dc898922aa5f6137998cc17962",
+    "norm_g_sha256": "cb4c80435792da10dda8e356ede40e1301f47253f8dadbcb54fd1c0b25742c52",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 1258,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1258,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 104322579,
+                "value": 118429093
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 8349,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8349,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 15553934,
+                "value": 25204739
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 46798,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "38259780e010074508e6e73fd8d5ba924f89c0c2a7dc2a4985bf13e2dd1f1731",
+    "energy": 22811054,
+    "nf_bits": 23154,
+    "ng_bits": 23165,
+    "norm_f_sha256": "a57bc75cfe7925f02444a7937e5f3e7dc11c8603598d07159ecb6a6625e7306b",
+    "norm_g_sha256": "c7363f45abefb13599cc21e4453720819262bf1a91275a87137d7b27d6399da9",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8083,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8083,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 138283911,
+                "value": 46083750
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11435,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11435,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 47705044,
+                "value": 55177610
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 47663,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "99decade8aca46b3955abd855ca1a81bce5b9a9c276d7292adfb58ceb06e7e72",
+    "energy": 22656625,
+    "nf_bits": 23092,
+    "ng_bits": 23208,
+    "norm_f_sha256": "d30fd842d062a19b75da99b610300bdeb7cb8e5f5b50a4af6f33e3c9f9c038c8",
+    "norm_g_sha256": "9de5c02cd76946296dc3037af9e59e95a00aaf16496e2c006cb0e4321bb870f4",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 1303,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1303,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 46453723,
+                "value": 147443422
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5430,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5430,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 33640423,
+                "value": 64701585
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 50532,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "82cffdcf0201100e5382a31eede0ca5524523b0262d90197daee1c1c36976438",
+    "energy": 22904231,
+    "nf_bits": 23186,
+    "ng_bits": 23144,
+    "norm_f_sha256": "db9f914cf341d1358a760d283ea39b1df015b6f8061033b0ff29aa4983964d85",
+    "norm_g_sha256": "b257314d5a56aa199993a2a65b40a1917c650d87c82fad39603b4e4dbfce7358",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 11172,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11172,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 128861337,
+                "value": 53604618
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5515,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5515,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 134557776,
+                "value": 18593257
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 51933,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "d3831e6b7aa7397fff48b94c82b5be800e2d4cb8cfd2df92129f5fb4503c18d4",
+    "energy": 22475452,
+    "nf_bits": 23132,
+    "ng_bits": 23224,
+    "norm_f_sha256": "17eb708e880bbce73f6bf1976c91cea0e4154bb42abd9e40c82897199db98089",
+    "norm_g_sha256": "f41741d7f002a47b93f8f9028829c66b973f76e035e2d481ba74e4ca76c4fd60",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 4769,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4769,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 34033010,
+                "value": 6722083
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6953,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6953,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 132961644,
+                "value": 99491744
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 52634,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "e9bc2cefe7e64b4f27d7ce062a2dbb5ce9e9cc5da43ee7340a0f28959f7f9682",
+    "energy": 22888759,
+    "nf_bits": 23237,
+    "ng_bits": 23214,
+    "norm_f_sha256": "7d01ca4af144f9e739e77a963f6b74b81ca26856f0ccaee65ba7d39c1145d8ab",
+    "norm_g_sha256": "fa89f37da1aeb1bd899b5cfc30c47f938a5c76d68775adb8fbe477ac809511ea",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 5773,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5773,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 117672948,
+                "value": 146730660
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 7391,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7391,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 134264716,
+                "value": 94293497
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_16760833",
+    "seed": null,
+    "position": 55671,
+    "q": 16760833,
+    "D": 12289,
+    "input_sha256": "bb2d37bfccbeedd276627fe48343294a5d6060a5d16bdec25d8e2d9d1af35eae",
+    "energy": 22552993,
+    "nf_bits": 23178,
+    "ng_bits": 23152,
+    "norm_f_sha256": "c6868e711b5eb5cba9e43699257f505899da2d24d6f98af74359196146424622",
+    "norm_g_sha256": "b3066d87302683eb5931d6f396dab7668e99ec62cc921877974d1b8e25bed01c",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 2788,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2788,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 103365567,
+                "value": 79411518
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 12060,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 12060,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 90618857,
+                "value": 33770172
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 219,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "6a4336bb71e66e9aee30e879ff7f17a0ab5bb0c5f8cea02268a0a4f63d1645a9",
+    "energy": 11251077,
+    "nf_bits": 22235,
+    "ng_bits": 22006,
+    "norm_f_sha256": "da9ff464a47d77387b62660e054c48950b91f0376738cc91977858e7a2e5c67e",
+    "norm_g_sha256": "49f5b84b364baefcaafa975fcd7e48b6f3261044de694edfcff4cfbb2ebae222",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7229,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 7229,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1421476812,
+                "value": 764414182
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 37022,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 37022,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1182908780,
+                "value": 216929456
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 738,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "2e050de6dbd29343ffcdc27a7b4cc1b45fa26f418fd21cd62cb34a073d1269f8",
+    "energy": 11437251,
+    "nf_bits": 22121,
+    "ng_bits": 22157,
+    "norm_f_sha256": "2ba0ec158398e8dc3bb06a13f24742be8c35744a078aa19e7212fc15bcd4edf4",
+    "norm_g_sha256": "b1bff15207c93387ac266b289cef606dd107e1a1cea00d004ce13788f42aa077",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10312,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 10312,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 771264981,
+                "value": 709403559
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 39507,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 39507,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 858254379,
+                "value": 83314674
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 1482,
+    "q": 8380417,
+    "D": 147457,
+    "input_sha256": "b167438682be77649f45fcaf330c8d007eb4db614bf6255062c3df18a55beaa8",
+    "energy": 11464464,
+    "nf_bits": 22202,
+    "ng_bits": 22144,
+    "norm_f_sha256": "7bdb3ea79a69af6aeb6134e5efc6e687e9a91b33b8bb41c5245d9f526db62d39",
+    "norm_g_sha256": "00142336cb59622a117129315cf3ac9f3034f78c852d4e3d5ec4fca3be539d1f",
+    "local": [
+      {
+        "p": 147457,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 40954,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 147457,
+                "root": 40954,
+                "value": 0
+              },
+              {
+                "modulus": 21743566849,
+                "root": 171385988,
+                "value": 11479969821
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 124128,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 147457,
+                "root": 124128,
+                "value": 0
+              },
+              {
+                "modulus": 21743566849,
+                "root": 10759176676,
+                "value": 18383611647
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 2628,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "37b6d5bb65b0ad23d2bf11c5020fbd43fdb24aa0da0f5f31f4b7a655df141f18",
+    "energy": 11007861,
+    "nf_bits": 22168,
+    "ng_bits": 22100,
+    "norm_f_sha256": "4d5453c304b2e066f630eb1e622bb1b272e9a0b5388c5dc08afd7dace3b9ab35",
+    "norm_g_sha256": "f8307f6122f6b4b6b5de063d207aa9e800074409f0ebadcd125877f465ea9c01",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7423,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7423,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 56721158,
+                "value": 18470367
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2933,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2933,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 96705074,
+                "value": 72345343
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 3340,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "928149140ea202e766a4d6a6c7082379a1c5d292ac854d1a34116aae522c3ed8",
+    "energy": 11324245,
+    "nf_bits": 22232,
+    "ng_bits": 22078,
+    "norm_f_sha256": "0ac8a18f59c1666d7dfeae654249952f7a57a8ca2b7d5920d7d7f608de07a6dd",
+    "norm_g_sha256": "0105d08ccda1f5c1ae58c9d0ca46f015d2aedbd65173833a0cb38e8ef031715d",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 2480,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2480,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 90117717,
+                "value": 44670515
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 8947,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8947,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 92950654,
+                "value": 99700657
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 10911,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "635484fa321facdf1fb90aa0511daeda1b220903f81a91b80d27bcd158add18e",
+    "energy": 11397083,
+    "nf_bits": 22248,
+    "ng_bits": 22199,
+    "norm_f_sha256": "59feb18f1768812fc2bf3ed09b8d2f3da82e44cb99e11cdbdcc4c78c2b3c552a",
+    "norm_g_sha256": "ae24a5c092d01e12edb818ee16bc23f0c0dddbee0376d4b6c3e469ad7d1b4ed6",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 5427,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5427,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 41198155,
+                "value": 69088758
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 4485,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4485,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 42684182,
+                "value": 56099285
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 12269,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "1b5f4973c74942720814134a23ff654e4bfdc1cec05ce2cb8f45d84d59b7eece",
+    "energy": 11402607,
+    "nf_bits": 22160,
+    "ng_bits": 22155,
+    "norm_f_sha256": "b97b4e89f2bffed67c7c94d5930ef63aaef97078cf75fe6f9ef51c80d8450e2c",
+    "norm_g_sha256": "4a203ac223b11af7416f8a83a1570ad0c3dedb7b17b35a9640399a6a90553e8e",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 2,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 11173,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11173,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 24564595,
+                "value": 42446206
+              }
+            ]
+          },
+          {
+            "root_mod_p": 746,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 746,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 85138938,
+                "value": 143842745
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 8968,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8968,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 39456658,
+                "value": 140352669
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 13103,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "c447383c1a6d7b02e597eb4cc735d89ca5d0957826e7b229e24410361e4437d4",
+    "energy": 11118381,
+    "nf_bits": 22064,
+    "ng_bits": 22157,
+    "norm_f_sha256": "cf83d217cc5dcf1c64fac7d1c606e4fbaad626948bdf10ead1372f88898a53a2",
+    "norm_g_sha256": "d4e5289f7b5c736e35adf614aaacd1c62f8cbff313dcc76d104e0b3d648a56e6",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8880,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8880,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 5157971,
+                "value": 45100630
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3579,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3579,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 147754226,
+                "value": 7815804
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 14970,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "f9676b800851ce553baf1379a10d5f0963690b71aa5a9af992c2daab44ed2291",
+    "energy": 11173400,
+    "nf_bits": 22121,
+    "ng_bits": 22143,
+    "norm_f_sha256": "5fa616640e2f75061556adef72d7c72f62e9543c8cd9d53ba8970d022393353b",
+    "norm_g_sha256": "ba96cb83593e7e608b7eeb0848242a43c0c573168e5ec7ad25d244393f4829c7",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 11976,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11976,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 148020692,
+                "value": 49156
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 7452,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7452,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 135407654,
+                "value": 104382766
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 17215,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "e9b549fa2be15ac53826915e17c5f76e8756c1943276672a8295010becf9405d",
+    "energy": 11057938,
+    "nf_bits": 22211,
+    "ng_bits": 22087,
+    "norm_f_sha256": "e2bdc21702a4c991232c7ef553fa22ccab2479c68e739567ba4e14df9a4016c4",
+    "norm_g_sha256": "5c7671922118af6ed5f6087ed8fc39c4473bf727d5c84fadaa56c9c8032cf0ae",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6899,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6899,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 14114671,
+                "value": 92622193
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6975,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6975,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 64929762,
+                "value": 47177471
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 18183,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "af7101e8b1517b9ef42ee9472395a825486e6d0c8848286440cceefbdfcef681",
+    "energy": 11291658,
+    "nf_bits": 22140,
+    "ng_bits": 22133,
+    "norm_f_sha256": "08b0a8f9a50fcd7c9dd09b8f9f9d34c2de9ea2bd6f26928f94916cb412ca2281",
+    "norm_g_sha256": "0fc6031db7ec4cc177294e32d4b8fd049b2af509d5135ee8aea6f15a38b46753",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10357,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10357,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 33669928,
+                "value": 73512798
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 10374,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10374,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 100313192,
+                "value": 104444211
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 19278,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "5f4a38f14fac4db09763119e340ff354792821459dc5dc9c88430c805c861637",
+    "energy": 11367468,
+    "nf_bits": 22083,
+    "ng_bits": 22227,
+    "norm_f_sha256": "cba8789ef7f0b811fe984cff43cfa1b9b9f4c0a1a40f2afa2c4d7230f96059a4",
+    "norm_g_sha256": "d2d1774581b44b6571bd8a60cdad806351554efd6fb38fce98d4b510e24b8134",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 17207,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 17207,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 503796546,
+                "value": 1058514162
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2551,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 2551,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1132860928,
+                "value": 1556067429
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 20550,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "274e876a5f7779583703763220841deb61f36250f01e9e83199b51bcd0a19add",
+    "energy": 11131547,
+    "nf_bits": 22162,
+    "ng_bits": 22073,
+    "norm_f_sha256": "0b8064135fc09120670e63d25fa2eee60d68a52a927309f172d0dd74e3a58feb",
+    "norm_g_sha256": "f3758de7611436b498039f2d3b77e848267783178686e291a2ae9655a16d44a3",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7265,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7265,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 28468589,
+                "value": 90705109
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6944,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6944,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 150854419,
+                "value": 117851510
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 22170,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "a2a62ccb0bab0c2e808eb1a3ade514ea18d4fa9e2548e4a425d117739b96e17a",
+    "energy": 11323906,
+    "nf_bits": 22187,
+    "ng_bits": 22115,
+    "norm_f_sha256": "47a6a0af11395a85aca7bd57c92464fc88c909d485c0778731864cba06dd0f8b",
+    "norm_g_sha256": "62f185cd990d1ecb8ab14d753352f3114fe7727ed3b66eb304116875816607c5",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10157,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10157,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 59034224,
+                "value": 37948432
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11738,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11738,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 75355597,
+                "value": 113316869
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 25193,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "6993b4df2bec299f360013a01e2980d57ff689a1c680c7339e32f4c282f0b803",
+    "energy": 11452729,
+    "nf_bits": 22169,
+    "ng_bits": 22081,
+    "norm_f_sha256": "9ac9ebff95ce3fd3551dfc5124b0d54fbe0d532a0e9ef357a7eac16545c67f0f",
+    "norm_g_sha256": "8964abd3de30769c30d5904e2209a97a437f7581ece1929279d4281b11bde6d1",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 2,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7227,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7227,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 41630070,
+                "value": 92646771
+              }
+            ]
+          },
+          {
+            "root_mod_p": 9388,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9388,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 22018987,
+                "value": 66213132
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 10154,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10154,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 11143988,
+                "value": 91675940
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 25483,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "23f326492b3164b55e65e66ff9a397357b223b9d87e2c4725593662bd8ff7193",
+    "energy": 11385199,
+    "nf_bits": 22179,
+    "ng_bits": 22153,
+    "norm_f_sha256": "ed0ee4b8d7592f82c6c460a4fb4f698ae4baa8e8d878c23b44c56ca5377fd865",
+    "norm_g_sha256": "ccf8663ee20654067147df3d34489cf103895cce483e41b65bddf661a34cc6b7",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6225,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6225,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 31195707,
+                "value": 145956453
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5169,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5169,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 115239122,
+                "value": 137243552
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 27023,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "cf03dfad59ac44d1139b60deb5c1d8ec63b88bdf05e5e540d27d8597c3e5b2cc",
+    "energy": 11341501,
+    "nf_bits": 22177,
+    "ng_bits": 22110,
+    "norm_f_sha256": "554357032e105f3505bc05c7af8a11927e5f6c5780076e1d261d00ced5a8884a",
+    "norm_g_sha256": "ec5c6998bf4afc149f06875eea990b391213c78686a06a1ddb69cbd5d1f1c2f4",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6560,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6560,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 8313924,
+                "value": 67061073
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 8235,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8235,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 28014866,
+                "value": 91405582
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 27110,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "f52e1099e67b1d96541465a468d7d8f7cd6829331f1ecf15ac45dd0c0b2e624c",
+    "energy": 11321577,
+    "nf_bits": 22169,
+    "ng_bits": 22103,
+    "norm_f_sha256": "ebfea8bef197a7d7ece57356701573c8f09becdcb8fa6cc122fc0997de134fe2",
+    "norm_g_sha256": "06f9d97a6be9b83494a9dd9930d72860eded55d2282a709c796617293323195f",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6897,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6897,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 11054708,
+                "value": 18027963
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5909,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5909,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 81359089,
+                "value": 60252967
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 28907,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "30cd34fc5cf15785ae39ea297cfe3448d55d17cda992a3fdef3c2e5ca7387df3",
+    "energy": 11414749,
+    "nf_bits": 22167,
+    "ng_bits": 22149,
+    "norm_f_sha256": "6fb417b85a132a3105f1c73a9f9c3698c9ee15744e9fee1852f89b75780e0aee",
+    "norm_g_sha256": "ff963fd3197d4f9ed8930264a118d1d1715251bb505f037d9f3b1d50c5c566ef",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 4667,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4667,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 100024838,
+                "value": 81021377
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 4211,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4211,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 52699443,
+                "value": 36068215
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 28947,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "b3c4198f714fe720a37ce998a36b3eb11447f8f216feda50ca478d9ef3056f97",
+    "energy": 11452375,
+    "nf_bits": 22253,
+    "ng_bits": 22126,
+    "norm_f_sha256": "166ef3de64fc7559763f8d550350e18546edaabffa8918eee9345c9f8dd15206",
+    "norm_g_sha256": "717e9f238b100df21b80357355db605629ade45e54dfc1c2b146ca6acaa0c34a",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6637,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6637,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 56007610,
+                "value": 54255935
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11693,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11693,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 9253021,
+                "value": 127301751
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 29455,
+    "q": 8380417,
+    "D": 503369729,
+    "input_sha256": "3421a0b7b0a2ae9f0807a44ff28b58a7ae10e111202e63058252f9dbefd63c88",
+    "energy": 11248737,
+    "nf_bits": 22061,
+    "ng_bits": 22171,
+    "norm_f_sha256": "c14618ad30d4d31867b021377f64bed0e6146b41229ae7679c6985fa33cba31c",
+    "norm_g_sha256": "afa149a872a0c2f804cfb461ca8e399c7d5f92b2f36f7819917f1f2241500c75",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10216,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10216,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 71532196,
+                "value": 39361667
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5380,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5380,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 17209980,
+                "value": 25573409
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 4574,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 4574,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1587448129,
+                "value": 1066296752
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 40669,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 40669,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1064780903,
+                "value": 929200285
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 29526,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "5d35eeecd7746044e60427144e97829d89752164a0b1b405ce0dcfbb21979b3e",
+    "energy": 11311038,
+    "nf_bits": 22156,
+    "ng_bits": 22180,
+    "norm_f_sha256": "357727c0abdd57b2f2d45dd154461bf0c4c079e417bec3d7e5dee86fab6d223d",
+    "norm_g_sha256": "e4be85cb85c1742870baed7e970120ee187b4b9683944cf079bb6a3731d4d113",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 2580,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2580,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 147470580,
+                "value": 16971109
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5645,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5645,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 112253371,
+                "value": 13100074
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 30177,
+    "q": 8380417,
+    "D": 61441,
+    "input_sha256": "90f5475d2153e9e69a438aed0fd2c266c11036061ea5152987ed42bbfbfc3b38",
+    "energy": 11416990,
+    "nf_bits": 22100,
+    "ng_bits": 22181,
+    "norm_f_sha256": "3eb9e095351f6c234860e2d0cba2a832a2e788d9062a0bfb9800bc96768671ba",
+    "norm_g_sha256": "286815160f173889d6d3caf4cd539a8ad41598da710180ae29624b84735c100a",
+    "local": [
+      {
+        "p": 61441,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8701,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 61441,
+                "root": 8701,
+                "value": 0
+              },
+              {
+                "modulus": 3774996481,
+                "root": 2295321579,
+                "value": 1211063551
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 20959,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 61441,
+                "root": 20959,
+                "value": 0
+              },
+              {
+                "modulus": 3774996481,
+                "root": 3116922889,
+                "value": 3431234086
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 30576,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "942e9029b35e78d0ad61f869ad793a34708d112b8730145418325676235469c2",
+    "energy": 11440330,
+    "nf_bits": 22141,
+    "ng_bits": 22248,
+    "norm_f_sha256": "e28b525453301b87afc8b1fffa7c9cb3e5fb594d79ea147c6d36818364679ae5",
+    "norm_g_sha256": "1d0a3ed796218df15b101169a225d38125809f0b9cda6965898a68457bfb7f9c",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 8408,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8408,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 29870678,
+                "value": 86182757
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 7366,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7366,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 139487516,
+                "value": 35957614
+              }
+            ]
+          },
+          {
+            "root_mod_p": 6493,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6493,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 82809775,
+                "value": 149766043
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 30962,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "fd7085e1cfc7a67f8377206ffeb29d2c19e55ce13e6fd7153619ae5c4ef5922b",
+    "energy": 11400426,
+    "nf_bits": 22090,
+    "ng_bits": 22147,
+    "norm_f_sha256": "d8235e1a325cfbbfbbf7b32f03e9846710c343abd0cbe71c1fc84d34faf4cdbb",
+    "norm_g_sha256": "79f6421729485ecfb7014d9f905d60073bc3b42d13f9ee09e1acf1a47c3e2877",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 8053,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8053,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 48131777,
+                "value": 49561537
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 9002,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9002,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 102548418,
+                "value": 40271053
+              }
+            ]
+          },
+          {
+            "root_mod_p": 6802,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6802,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 121348388,
+                "value": 150884342
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 31452,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "1a65e2c6d74c72b1f252a0c393f6187319e0296152d3f02877fb4e3f406aa13b",
+    "energy": 11313087,
+    "nf_bits": 22165,
+    "ng_bits": 22097,
+    "norm_f_sha256": "3807e916398fa4e8d321002eeb7546ea94e9e4895cb633f8ff3c90613f4adb1f",
+    "norm_g_sha256": "a3bd33e0353187148d3ec0f6049d41d92611bde9c580b40da28e5c09768a8837",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 1285,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1285,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 320799,
+                "value": 39103598
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 628,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 628,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 130534386,
+                "value": 147173064
+              }
+            ]
+          },
+          {
+            "root_mod_p": 11622,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11622,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 43465526,
+                "value": 41733444
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 32140,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "4f9bf4e533b9a0d2c9b15fde43831206e12d2d07ab5fcd71b56f74f18c1444c9",
+    "energy": 11344743,
+    "nf_bits": 22166,
+    "ng_bits": 22153,
+    "norm_f_sha256": "3bfa16518b439e855fdfc4ec865dafa8a40d4f4f03b7c70e6f72d85beafe7356",
+    "norm_g_sha256": "b0edcf6a89c58bad39ba03c0b51c631d6f5edfa7401693f7ab01a35b6c53552f",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 29022,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 29022,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 386414135,
+                "value": 1075185289
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 32267,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 32267,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1236030442,
+                "value": 1500852001
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 32890,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "1929f58a75c8b962d125eb7dd5f639acadd5a7127a804dc1c3c4c4732a96b2a0",
+    "energy": 11259671,
+    "nf_bits": 22176,
+    "ng_bits": 22122,
+    "norm_f_sha256": "75a6e9810da05212becad68dfc4eeca93db51bc31c2e8d0f68e1b0bbca1bbbfb",
+    "norm_g_sha256": "b938429e555a600443c7c8d3b5ae099b81bc0bbd31b944795fb66cbb41704bb2",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9514,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9514,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 48452752,
+                "value": 127498375
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11514,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11514,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 65241526,
+                "value": 100179928
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 33726,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "c27491370597b64b628dc65f8ae091f3af8cc846c0fb1af55c5174190bebcfec",
+    "energy": 11426281,
+    "nf_bits": 22232,
+    "ng_bits": 22041,
+    "norm_f_sha256": "22829d5e8b464fa98672ffca9271ae55a26bcb0b9432db0465fe10dcf44fa49f",
+    "norm_g_sha256": "9479b87a86bc4306c5a23f0eb9cad5ce9f4492c8d966244ab99676a7f5f11f9b",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9964,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9964,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 87040662,
+                "value": 89132117
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 2970,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 2970,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 144988592,
+                "value": 81304024
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 33729,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "e2895c1aa9d20807106f0a1ce39bca2aa21e3efb70684985dbcf8b22479d8e27",
+    "energy": 11243063,
+    "nf_bits": 22182,
+    "ng_bits": 22118,
+    "norm_f_sha256": "f9c17e3b08e2ae38ecd2507ea3f21f96670e88849835b9b2ec36019fdda687bf",
+    "norm_g_sha256": "d8d888fd8faae3a1ff8b0c05f90f3a4a19cc22ea39352c9f36ea61165f8d9d12",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 8371,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 8371,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 33250116,
+                "value": 8614589
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 201,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 201,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 108241713,
+                "value": 35982192
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 33820,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "05e04b0a6ac300f865668721b3827d602ec5ba566ea859edde3eb1ee3afc263f",
+    "energy": 11168760,
+    "nf_bits": 22047,
+    "ng_bits": 22195,
+    "norm_f_sha256": "ae7b30d1bd0f41644a32007f72be07957dd28a8b1cfa4fbd178f7912a7b7f340",
+    "norm_g_sha256": "0003ca06226195e3232aa43eb067eddbf68a92e5d74f59b83a1d8bda5890065e",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 5311,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5311,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 67570233,
+                "value": 103153866
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 4533,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4533,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 62137717,
+                "value": 34163420
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 34410,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "7f10705e1a8b7ba797130041597e8a2a59ec43fb1b6b59e449e3efeaf113d895",
+    "energy": 11457487,
+    "nf_bits": 22130,
+    "ng_bits": 22136,
+    "norm_f_sha256": "89f5840ac22f1f9b9f314acb80c48ff1d087920db21742f571f373a5a67ba726",
+    "norm_g_sha256": "8f0d1dc78bd1e269eb4770c63200f51eb9d96c72deb830bb688a10b4ad897323",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 20106,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 20106,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1084831230,
+                "value": 151760505
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 37022,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 37022,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1182908780,
+                "value": 603191686
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 35551,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "48f582513d2d9ca7b37177a0b69e7f2eb09ec4dd5eeb19c5466f5d3b2e823084",
+    "energy": 11413717,
+    "nf_bits": 22118,
+    "ng_bits": 22234,
+    "norm_f_sha256": "b00553aeea911063e39ff1e4983e868ceb67403756d4e6005eef9bad4e29a35f",
+    "norm_g_sha256": "cde87596050f80c9b0d20843d8d27d3190b5114411be41e51dec10eff43169e9",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 1633,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1633,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 120102030,
+                "value": 87313345
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 996,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 996,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 8222337,
+                "value": 130951584
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 38169,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "1dcb01896d8e1762da98f72a43bd886fb7f08c78ad15cfbb8d2a533575d426d1",
+    "energy": 11458426,
+    "nf_bits": 22047,
+    "ng_bits": 22213,
+    "norm_f_sha256": "2117036fd9f1b7a03588569fdf6b5da8902e3694ec0ba147e0d842b3be3dc07e",
+    "norm_g_sha256": "b28539d1746f9b34f610059b4122e7ef7e239666e7e2c1e0ded54a9f9603aea5",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9749,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9749,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 56797218,
+                "value": 126588989
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 10778,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10778,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 65769217,
+                "value": 32135735
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 38435,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "a34d5bdab778aab2c55b1eacfe3268d271ee8cacceed3e27694d6c0c99be8d33",
+    "energy": 11434217,
+    "nf_bits": 22198,
+    "ng_bits": 22129,
+    "norm_f_sha256": "fc3a28f2e6d7da0eaede6c196606041ece55ea7304cc1274c7ee8988dfda76fd",
+    "norm_g_sha256": "489621d9a7856739d3648e2defeccbe191aadb846005f2caabc1a40087cc086b",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 24155,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 24155,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1565021082,
+                "value": 1005592550
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 31617,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 31617,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1545408225,
+                "value": 793947063
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 41267,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "403f450d53f3a828e5e3c98e81a7b7c53598e45e944796d3428f85838fc9904e",
+    "energy": 11207056,
+    "nf_bits": 22209,
+    "ng_bits": 22091,
+    "norm_f_sha256": "30cb7e0a6fd5afde5ddecef44f6939400e9401c04e06a5538b0aed4b9b992a44",
+    "norm_g_sha256": "0c7af955d8f333af5f3548d9f2c5350cb99c6ff9de1f671040c70266440f51ca",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9701,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9701,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 102622851,
+                "value": 39189621
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 9354,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9354,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 110942157,
+                "value": 121833146
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 44084,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "02fa827389b382715253fb752bfa89f9f1caff224d9feeb0d49702c0d1518058",
+    "energy": 11220534,
+    "nf_bits": 22154,
+    "ng_bits": 22075,
+    "norm_f_sha256": "461ebe16444315272fa2cad198c660b7b162f04618d3fd14b33fee77839b6078",
+    "norm_g_sha256": "bdd48fc6c3d86cc4d13c39b03ae287ad58af30903e64d8380f8ecb34a4625ceb",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 3,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9706,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9706,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 23149893,
+                "value": 88075263
+              }
+            ]
+          },
+          {
+            "root_mod_p": 7647,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7647,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 72893706,
+                "value": 39570580
+              }
+            ]
+          },
+          {
+            "root_mod_p": 12088,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 12088,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 42777808,
+                "value": 51945603
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3179,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3179,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 126014585,
+                "value": 111178583
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 45946,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "9c6abf3d00a410e95a83f135e229a60cd8855b03e229d509733b2d9b614c75da",
+    "energy": 11389429,
+    "nf_bits": 22225,
+    "ng_bits": 22157,
+    "norm_f_sha256": "60afdc7b8e1d406df9f57d18850c2ac9b2763f1a616c513c87ab45bbe046c911",
+    "norm_g_sha256": "6403232bac7ee335034b18880fe1e8a7308020195da1837c254637b9da386fe4",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 7722,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 7722,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 139659918,
+                "value": 125470690
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 10152,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10152,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 115108926,
+                "value": 105980336
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 46415,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "739ce29555bb8ffac486935351d1fc78434b545c06bfc4eb3865b5f97297e311",
+    "energy": 11423060,
+    "nf_bits": 22089,
+    "ng_bits": 22151,
+    "norm_f_sha256": "01e023fe0cc4fe323d28a3e23ce051980ec60d980e9f5a4e53bc2312c198156c",
+    "norm_g_sha256": "df5383e1c55a07d6d478518ece8b3cdc84761d21499a803fecddd40c90556032",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 3752,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3752,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 112411235,
+                "value": 15963411
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 10133,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10133,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 68779377,
+                "value": 34421489
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 47073,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "a7cbe620db690cfab332b043dcd0759830d3aa523cd05ee1b40c16a8f15faf2f",
+    "energy": 11339943,
+    "nf_bits": 22091,
+    "ng_bits": 22170,
+    "norm_f_sha256": "b94c10c66dbd3794f8980b04b147801d8b3fa8dfeb4ee98f6dc65c4cb86cb51f",
+    "norm_g_sha256": "556bebc49b93bf1778d01d100579d9eb147ed3d8888b1af0a915598ef24bd467",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 328,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 328,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 62453026,
+                "value": 1843350
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 6841,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6841,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 35005913,
+                "value": 28682526
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 47219,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "f211b8ec4e653aa4935ba02e51a370094acd9a6a1d434f4595ddb645ab3db645",
+    "energy": 11361010,
+    "nf_bits": 22101,
+    "ng_bits": 22146,
+    "norm_f_sha256": "a2c829ba1c3937cac9cf05897f9c7954bf7144788834633551951802f08d8468",
+    "norm_g_sha256": "76778ed124533385b42dc19c76abeadffa2b17ca9a75dd9d4b2c06ba2596e951",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 6462,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6462,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 16461433,
+                "value": 121071228
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 4777,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 4777,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 14358329,
+                "value": 37456872
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 47227,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "40b24f1d85a0debf44b6b4bbbee50e39b1533d46033703e811dd32c1e08e766a",
+    "energy": 11149476,
+    "nf_bits": 22181,
+    "ng_bits": 22101,
+    "norm_f_sha256": "01b0d2e1bcf737e67030353fc36d4c4f203aadb1b5c85e3a473ec703b162124f",
+    "norm_g_sha256": "a41209795d30386c52fe3f9cdd3473cd30ab35a8a2c786dde00acf0d05c44e97",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 11128,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11128,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 32011684,
+                "value": 28633370
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 1451,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1451,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 38945292,
+                "value": 131971571
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 51265,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "bf0d255cc6a5ecd13021d0b9443b462e70cec95d5f1150577f8f12b4dc770ccb",
+    "energy": 11333357,
+    "nf_bits": 22127,
+    "ng_bits": 22128,
+    "norm_f_sha256": "0e25aa8d598642b85e9b58a1cfaad5ce3db39f8d1344cfe1b8c9a5f771780fc2",
+    "norm_g_sha256": "026981e3bb7a1f4283eeab7b865dbbb968e25644476f6b6b3c94fc3154db625d",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9404,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9404,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 52323677,
+                "value": 7619180
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11945,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11945,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 148905469,
+                "value": 33020543
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 51694,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "f3784c37e58dec0a0f9a27c395fbd3aac72322a1796a5dc27795f4fdc0ec7071",
+    "energy": 11257437,
+    "nf_bits": 22123,
+    "ng_bits": 22100,
+    "norm_f_sha256": "f87c41a5926d323d51d05c5407fe20393eacff7febcaec4e26131f34491870d0",
+    "norm_g_sha256": "e21f9a6be4713f303568f49705d8b2ac783164481741738c1f90520c35759f3a",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 10792,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 10792,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 142956440,
+                "value": 15398117
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 11523,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11523,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 43195069,
+                "value": 65451214
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 53248,
+    "q": 8380417,
+    "D": 40961,
+    "input_sha256": "4e3ff0e267265393e514bb9d9ee546b8e74a2fed8ac0d075e8ef536471242647",
+    "energy": 11406632,
+    "nf_bits": 22101,
+    "ng_bits": 22178,
+    "norm_f_sha256": "e255f0c84a6239aac8cbbab3b9c17f457b59bfa93f961390f5270050d2b7d127",
+    "norm_g_sha256": "860ccef984a1f690b9b9f3c1123f313eb8ad9fbd098292ac7444397f3df6e398",
+    "local": [
+      {
+        "p": 40961,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 16340,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 16340,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 1153150412,
+                "value": 1068918256
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 29859,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 40961,
+                "root": 29859,
+                "value": 0
+              },
+              {
+                "modulus": 1677803521,
+                "root": 488899394,
+                "value": 398427647
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 53648,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "b560963e6f0919280902abe4cf2b3b0bed661542253db4237d8fa42517aa069c",
+    "energy": 11231265,
+    "nf_bits": 22136,
+    "ng_bits": 22140,
+    "norm_f_sha256": "916d64538128b90737858914d6c3276d36ac7231e71e3f24485140af265625b9",
+    "norm_g_sha256": "e6893b1f3806ce7dffbfe71e284084cd61f3a32f9b6884e05c57381d5b70e8f2",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 9374,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 9374,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 7050971,
+                "value": 137808846
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 5834,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 5834,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 21437850,
+                "value": 22587182
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 53752,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "59180088df0f7958432fe3919293d1e2b2ed466bdd0803c93316de5005dfb16e",
+    "energy": 11378071,
+    "nf_bits": 22153,
+    "ng_bits": 22173,
+    "norm_f_sha256": "57262216fdb41b24525af77372e8960b94abdd384ae3163587292b98c37e192b",
+    "norm_g_sha256": "c5d256693a0d67fb3ebce1b24158ffe0029f46fa6bf7181b35620f06c4d921f9",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 2,
+        "f": [
+          {
+            "root_mod_p": 6880,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 6880,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 85452297,
+                "value": 135904051
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 3330,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3330,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 38308143,
+                "value": 20141671
+              }
+            ]
+          },
+          {
+            "root_mod_p": 11738,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 11738,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 75355597,
+                "value": 66962761
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 54734,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "3d7863ab3cf09a5955b6a1a9e2cf463de38ea8bf9aac7840ac2d828d5531db23",
+    "energy": 11425191,
+    "nf_bits": 22195,
+    "ng_bits": 22155,
+    "norm_f_sha256": "ada2af3907092b4538916363519536ef25db38dda3f612e920cea4e135b6c948",
+    "norm_g_sha256": "3d07585c25c3bc241c297b1e6773a6e6f2b88dbeca62fe643ffe08a8918d302c",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 3857,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 3857,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 124958409,
+                "value": 82950750
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 1402,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1402,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 100574578,
+                "value": 74102670
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "population": "filtered_8380417",
+    "seed": null,
+    "position": 55868,
+    "q": 8380417,
+    "D": 12289,
+    "input_sha256": "443ead599afea1367f5d1e421633a74197405ed5b6ab5f004b5321d826743877",
+    "energy": 11150016,
+    "nf_bits": 22170,
+    "ng_bits": 22061,
+    "norm_f_sha256": "2a28ecc19e5e502dc957120a858ff0e6732eec22f4027fb2436eea67c49d8005",
+    "norm_g_sha256": "479fb4eb132042ec7ce8a0a325f0576eaaf12e19696302e307727770f31b237b",
+    "local": [
+      {
+        "p": 12289,
+        "v_D": 1,
+        "v_norm_f": 1,
+        "v_norm_g": 1,
+        "f": [
+          {
+            "root_mod_p": 818,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 818,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 22981248,
+                "value": 8110740
+              }
+            ]
+          }
+        ],
+        "g": [
+          {
+            "root_mod_p": 1622,
+            "order": 1,
+            "hensel": [
+              {
+                "modulus": 12289,
+                "root": 1622,
+                "value": 0
+              },
+              {
+                "modulus": 151019521,
+                "root": 70061211,
+                "value": 73389908
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

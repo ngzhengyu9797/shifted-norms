@@ -1,0 +1,80 @@
+{
+ "N=2 r=3 q=1": {
+  "correction_checked_vs_master": 1560,
+  "even_d_no_cert(and_not_unit)": 624,
+  "final_F_bits_max": 2,
+  "gcdext_normalised": 2400,
+  "inputs": 2401,
+  "max_ratio_bits_vs_master": 0.5377157309218195,
+  "max_tries_over_n-1": 1.0,
+  "noncentered_rep_fails": 128,
+  "odd_d_nonunit_no_cert": 216,
+  "odd_d_unit_corrected": 1560,
+  "zero_pair_raises": 1
+ },
+ "N=2 r=3 q=17": {
+  "correction_checked_vs_master": 1560,
+  "even_d_no_cert(and_not_unit)": 624,
+  "final_F_bits_max": 6,
+  "gcdext_normalised": 2400,
+  "inputs": 2401,
+  "max_ratio_bits_vs_master": 0.6624817708958916,
+  "max_tries_over_n-1": 1.0,
+  "noncentered_rep_fails": 128,
+  "odd_d_nonunit_no_cert": 216,
+  "odd_d_unit_corrected": 1560,
+  "zero_pair_raises": 1
+ },
+ "N=2 r=3 q=2": {
+  "correction_checked_vs_master": 1560,
+  "even_d_no_cert(and_not_unit)": 624,
+  "final_F_bits_max": 3,
+  "gcdext_normalised": 2400,
+  "inputs": 2401,
+  "max_ratio_bits_vs_master": 0.5181724772006279,
+  "max_tries_over_n-1": 1.0,
+  "noncentered_rep_fails": 128,
+  "odd_d_nonunit_no_cert": 216,
+  "odd_d_unit_corrected": 1560,
+  "zero_pair_raises": 1
+ },
+ "N=4 r=1 q=1": {
+  "correction_checked_vs_master": 4720,
+  "even_d_no_cert(and_not_unit)": 1680,
+  "final_F_bits_max": 3,
+  "gcdext_normalised": 6560,
+  "inputs": 6561,
+  "max_ratio_bits_vs_master": 0.3778945839182216,
+  "max_tries_over_n-1": 0.3333333333333333,
+  "noncentered_rep_fails": 128,
+  "odd_d_nonunit_no_cert": 160,
+  "odd_d_unit_corrected": 4720,
+  "zero_pair_raises": 1
+ },
+ "N=4 r=1 q=17": {
+  "correction_checked_vs_master": 4720,
+  "even_d_no_cert(and_not_unit)": 1680,
+  "final_F_bits_max": 7,
+  "gcdext_normalised": 6560,
+  "inputs": 6561,
+  "max_ratio_bits_vs_master": 0.5639491887396556,
+  "max_tries_over_n-1": 0.3333333333333333,
+  "noncentered_rep_fails": 128,
+  "odd_d_nonunit_no_cert": 160,
+  "odd_d_unit_corrected": 4720,
+  "zero_pair_raises": 1
+ },
+ "N=4 r=1 q=2": {
+  "correction_checked_vs_master": 4720,
+  "even_d_no_cert(and_not_unit)": 1680,
+  "final_F_bits_max": 4,
+  "gcdext_normalised": 6560,
+  "inputs": 6561,
+  "max_ratio_bits_vs_master": 0.36363636363636365,
+  "max_tries_over_n-1": 0.3333333333333333,
+  "noncentered_rep_fails": 128,
+  "odd_d_nonunit_no_cert": 160,
+  "odd_d_unit_corrected": 4720,
+  "zero_pair_raises": 1
+ }
+}

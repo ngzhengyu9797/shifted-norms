@@ -1,0 +1,3 @@
+K_+(2)/4 = -0.214724833348898
+max over grid of [elementary optimum - spectral RHS]: -0.131848756931 at (u,h,elem,spectral)= (0.0, 0.34657359027997264, 0.0, 0.1318487569310751)
+positive means the spectral inequality would be stronger than this elementary optimum for that weighted contact sum

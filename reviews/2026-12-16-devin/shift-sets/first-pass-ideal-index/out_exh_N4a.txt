@@ -1,0 +1,9 @@
+N4a: pairs=6560 violations_of_theorem=0 failure_primes_not_deficient=0
+  A=(0, 3, 6, 9) predicted=BAD deficient=[3] fail=128 fail_coprime=128
+  A=(0, 3, 6, 12) predicted=BAD deficient=[3] fail=128 fail_coprime=128
+  A=(0, 3, 9, 12) predicted=BAD deficient=[3] fail=128 fail_coprime=128
+  A=(0, 6, 9, 12) predicted=BAD deficient=[3] fail=128 fail_coprime=128
+  A=(0, 1, 2) predicted=BAD deficient=[] fail=0 fail_coprime=0
+  A=(0, 1, -1) predicted=BAD deficient=[] fail=0 fail_coprime=0
+  A=(0, 2, 4) predicted=BAD deficient=[] fail=0 fail_coprime=0
+  218 sets predicted good, all with fail=0

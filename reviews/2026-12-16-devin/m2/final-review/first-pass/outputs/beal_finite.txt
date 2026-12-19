@@ -1,0 +1,1 @@
+S 23299 T 546773 pairs 271433350 sum 167 difference 258 primitive 0 0

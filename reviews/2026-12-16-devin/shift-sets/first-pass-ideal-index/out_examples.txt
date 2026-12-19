@@ -1,0 +1,24 @@
+E1: N=2 f=[2, 1] g=[2, -1] A=[0, 5] good(A)=False deficient=[5]
+   n(g), n(f+ag) = [5, 5, 160]
+   G_A=5 index(own HNF)=1 index(PARI)=1
+E2: N=2 f=[2, 1] g=[2, -1] A=[0, 9] good(A)=True deficient=[]
+   n(g), n(f+ag) = [5, 5, 464]
+   G_A=1 index(own HNF)=1 index(PARI)=1
+E3: N=2 f=[2, 1] g=[2, -1] A=[0] good(A)=False deficient=[]
+   n(g), n(f+ag) = [5, 5]
+   G_A=5 index(own HNF)=1 index(PARI)=1
+E4: N=4 f=[2, 1, 1, 0] g=[2, 2, 1, 0] A=[0, 3, 6, 9] good(A)=False deficient=[3]
+   n(g), n(f+ag) = [9, 18, 2529, 22338, 91521]
+   G_A=9 index(own HNF)=1 index(PARI)=1
+E5: N=4 f=[2, 1, 1, 0] g=[2, 2, 1, 0] A=[0, 1, 2, 3] good(A)=True deficient=[]
+   n(g), n(f+ag) = [9, 18, 193, 850, 2529]
+   G_A=1 index(own HNF)=1 index(PARI)=1
+E6: N=4 f=[2, 0, 1, 0] g=[3, 0, 1, 0] A=[0, 5, 10, 15] good(A)=False deficient=[5]
+   n(g), n(f+ag) = [100, 25, 105625, 1311025, 6076225]
+   G_A=25 index(own HNF)=1 index(PARI)=1
+E7: N=4 f=[-6, 18, 30, 24] g=[-9, 21, 39, 33] A=[0, 1, 2, 3] good(A)=True deficient=[]
+   n(g), n(f+ag) = [5832, 11664, 125064, 550800, 1638792]
+   G_A=648 index(own HNF)=648 index(PARI)=648
+E8: N=4 f=[-6, 18, 30, 24] g=[-9, 21, 39, 33] A=[0, 3, 6, 9] good(A)=False deficient=[3]
+   n(g), n(f+ag) = [5832, 11664, 1638792, 14475024, 59305608]
+   G_A=5832 index(own HNF)=648 index(PARI)=648

@@ -1,0 +1,8 @@
+filtered_16760833 45566 16760833 gcd(f,g) 331777 gcd(f+g,g) 12289 gcd(f+g,f) 1
+certificate {'d': 331777, 'gcd_g_h': 12289, 'gcd_f_h': 1, 'combined': 1, 'equation': True, 'residual': True, 'digest': '8cefb4b446ecae089754ee1b9c21031237420b4fbc5811c1ed37b7d0fe528749'} seconds 34.04
+filtered_16760833 55671 16760833 gcd(f,g) 12289 gcd(f+g,g) 65537 gcd(f+g,f) 1
+certificate {'d': 12289, 'gcd_g_h': 65537, 'gcd_f_h': 1, 'combined': 1, 'equation': True, 'residual': True, 'digest': '133299e27cb9978ca439d8d84060fb6474d4a397147cd00cdb1394638090623d'} seconds 35.464
+filtered_8380417 22170 8380417 gcd(f,g) 12289 gcd(f+g,g) 557057 gcd(f+g,f) 1
+certificate {'d': 12289, 'gcd_g_h': 557057, 'gcd_f_h': 1, 'combined': 1, 'equation': True, 'residual': True, 'digest': '3b826a4dd1842032460b729c6ea10de3d254d50d7408da4556bf42907995c161'} seconds 33.07
+filtered_8380417 32140 8380417 gcd(f,g) 40961 gcd(f+g,g) 12289 gcd(f+g,f) 1
+certificate {'d': 40961, 'gcd_g_h': 12289, 'gcd_f_h': 1, 'combined': 1, 'equation': True, 'residual': True, 'digest': '0798771ef21c5d84af54bbbdbb33e1f5f3e724710b00aa88c58b6054b33dea13'} seconds 35.104

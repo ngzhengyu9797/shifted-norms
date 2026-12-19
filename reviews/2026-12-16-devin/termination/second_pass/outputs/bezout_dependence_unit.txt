@@ -1,0 +1,5 @@
+{
+ "N=4 unit, d>1, same_output=True": 477,
+ "N=8 unit, d>1, same_output=True": 1224
+}
+first differing example: null

@@ -1,0 +1,10 @@
+3-prime direct witness assignments through 6 shifts agree
+1 conditional upper columns agree at 14 decimal places
+2 conditional upper columns agree at 14 decimal places
+3 conditional upper columns agree at 14 decimal places
+4 conditional upper columns agree at 14 decimal places
+5 conditional upper columns agree at 14 decimal places
+6 conditional upper columns agree at 14 decimal places
+7 conditional upper columns agree at 14 decimal places
+8 conditional upper columns agree at 14 decimal places
+9 conditional upper columns agree at 14 decimal places

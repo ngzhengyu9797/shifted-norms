@@ -1,0 +1,20 @@
+B 1000000000 K 244140 split primes 24732 smallest [12289, 40961, 61441, 65537, 86017, 114689]
+Tail allowances, upper (absolute probabilities) ['0.000001024002622', '0.000000159237100', '0.000000000000001']
+Uniform single-prime diagnostic, before parity, no q-unit conditioning
+12289 [ 0.02355253728 , 0.02355253729 ]
+40961 [ 0.00237729176 , 0.00237729177 ]
+61441 [ 0.00107422434 , 0.00107422435 ]
+114689 [ 0.00031308376 , 0.00031308377 ]
+147457 [ 0.00019014815 , 0.00019014816 ]
+q 16760833
+T and at least one split norm collision through B [ 0.02267776597 , 0.02267776655 ]
+T and common split prime ideal through B [ 0.00001276034 , 0.00001276050 ]
+both q-units and solvable, per raw ideal draw [ 0.74980279420 , 0.74980397760 ]
+both q-units, solvable and scalar gcd >1, per raw ideal draw [ 0.02266382224 , 0.02266618944 ]
+fraction missed among solvable q-unit pairs [ 0.03022632970 , 0.03022953451 ]
+q 8380417
+T and at least one split norm collision through B [ 0.02267219212 , 0.02267219270 ]
+T and common split prime ideal through B [ 0.00001275721 , 0.00001275737 ]
+both q-units and solvable, per raw ideal draw [ 0.74961958007 , 0.74962076347 ]
+both q-units, solvable and scalar gcd >1, per raw ideal draw [ 0.02265825152 , 0.02266061873 ]
+fraction missed among solvable q-unit pairs [ 0.03022628591 , 0.03022949150 ]

@@ -14,6 +14,10 @@ Three later mathematical drafts address questions raised by the earlier work. **
 
 The [reproduction guide](../research/prior-audit/README.md) links the computations and the two additional replay checks related to items 6 and 7. A matching digest or numerical endpoint verifies a computation only. These results do not establish security or justify a change to the generator.
 
+## Independent readings of the follow-up drafts
+
+Four AI readers have since reviewed the three drafts and the local-orders study, each after freezing a blind first pass. Their [consolidated report](2026-12-16-devin/CONSOLIDATED_REPORT.md) and [files](2026-12-16-devin/README.md) are preserved as submitted. They found no mathematical error, request a few wording corrections, and list what remains open, including any statement about the Gram–Schmidt-filtered law. These are automated readings without human review.
+
 ## Independent review protocol
 
 For a fresh derivation, use the [base revision](https://github.com/ngzhengyu9797/shifted-norms/tree/9917e68d0697fbd77746a21d2d7c385cca7d7511) first and record what was read. Freeze the derivation and numerical results before consulting the December 16 drafts. Keep evidence from the ideal rounded-normal distribution separate from filtered or implementation-specific data.

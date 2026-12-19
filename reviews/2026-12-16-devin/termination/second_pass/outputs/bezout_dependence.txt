@@ -1,0 +1,8 @@
+{
+ "N=2 unit=False same_output=False": 128,
+ "N=2 unit=False same_output=True": 736,
+ "N=2 unit=True same_output=True": 1632,
+ "N=4 unit=False same_output=True": 7360,
+ "N=4 unit=True same_output=True": 18880
+}
+first differing example: {"N": 2, "f": [-2, -1], "g": [-2, -1], "q": 1, "k": 1, "d": 5, "F_gmp": [2, -1], "G_gmp": [0, 0], "F_alt": [0, 0], "G_alt": [-2, 1]}

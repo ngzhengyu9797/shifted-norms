@@ -1,0 +1,6 @@
+Exact threshold-two occupancy probability at p0: 0.00015421986938501776 0.00015421986938501777
+B9 <= exact <= B8: 0.00015421986938494528 0.00015421986938755782
+truncation width upper: 0.0000000000000026125289442
+N-1 upper <= N upper: checked; 9610 pointwise truncation tests passed
+q 16760833 Pr(U and S) >= 0.000115629557891 Pr(B|U and S) <= 0.002470331326 percentage <= 0.247033133
+q 8380417 Pr(U and S) >= 0.000115601291791 Pr(B|U and S) <= 0.002470935355 percentage <= 0.247093536
